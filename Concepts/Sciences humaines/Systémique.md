@@ -14,4 +14,6 @@ maj: 2026-11-10
 
 Voir aussi : [[Système complexe]], [[Homéostasie]], [[Rétroaction]].
 
-Résumés : [[1 - Histoire du design]]
+[[1 - Introduction théorie des organisations]] : « l'organisation comme système ouvert vs système fermé » (diapositive 27) ; la main-d'œuvre de l'organisation agentique doit appliquer la conception de systèmes (diapositive 6) ; les compléments présentent les approches systémiques des organisations (Katz et Kahn, 1966).
+
+Résumés : [[1 - Histoire du design]], [[1 - Introduction théorie des organisations]]

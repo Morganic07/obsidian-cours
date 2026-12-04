@@ -12,6 +12,8 @@ maj: 2026-11-10
 
 [[2 - Histoire du design]] : l'ARPA est l'agence de recherche du département de la Défense ; ARPANET est financé par le Pentagone ; les avancées de la région de Stanford se font en collaboration avec des projets militaires.
 
+[[1 - Introduction théorie des organisations]] (étude de cas Boeing) : la Navy achète en 1917 les hydravions Model C, début d'un long partenariat entre Boeing et l'armée américaine ; l'US Air Force commande le F-22 dans les années 1990.
+
 Voir aussi : [[ARPANET]], [[RAND Corporation]].
 
-Résumés : [[2 - Histoire du design]]
+Résumés : [[2 - Histoire du design]], [[1 - Introduction théorie des organisations]]

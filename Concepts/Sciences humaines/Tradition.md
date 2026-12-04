@@ -12,4 +12,6 @@ maj: 2026-11-24
 
 [[3 - these de Simondon]] : « la tradition est l'aspect le plus inconscient de l'historicité » : elle masque l'ordre du successif et suppose une invariance de la successivité ; « le traditionalisme réel repose sur l'absence d'une représentation de la série du devenir » ([[Ordre du simultané et ordre du successif]], [[Opposition ville-campagne]]).
 
-Résumés : [[3 - these de Simondon]]
+[[1 - Introduction théorie des organisations]] (diapositives 10 et 11) : l'idéologie d'une organisation réunit « traditions, valeurs, croyances » ; la domination traditionnelle de Weber (compléments).
+
+Résumés : [[3 - these de Simondon]], [[1 - Introduction théorie des organisations]]

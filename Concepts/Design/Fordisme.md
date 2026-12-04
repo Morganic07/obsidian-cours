@@ -17,4 +17,6 @@ En Management de l'innovation (Year 4), le dossier Douze innovations l'évoque �
 
 Voir aussi : [[Bullshit jobs]], [[Santé au travail]], [[Keynésianisme]], [[Secteurs d'activité]].
 
-Résumés : [[Santé au travail (Projet year 3)]]
+Dans les compléments de [[1 - Introduction théorie des organisations]] : la chaîne de montage de Ford (1913) prolonge l'organisation scientifique du travail ; la bureaucratie mécaniste de Mintzberg en est la structure.
+
+Résumés : [[Santé au travail (Projet year 3)]], [[1 - Introduction théorie des organisations]]

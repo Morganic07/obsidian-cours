@@ -12,6 +12,8 @@ maj: 2026-11-10
 
 [[2 - De courrier à courriels]] : des lecteurs âgés du *New York Times* protestent contre l'application par Nick Bilton d'une analyse coût-bénéfice à la correspondance personnelle.
 
+[[1 - Introduction théorie des organisations]] (compléments) : dans le cas du Boeing 737 MAX, l'arbitrage entre coût et sécurité (un capteur au lieu de deux, formation évitée aux compagnies).
+
 Voir aussi : [[Raison instrumentale]], [[Rationalisation]].
 
-Résumés : [[2 - De courrier à courriels]]
+Résumés : [[2 - De courrier à courriels]], [[1 - Introduction théorie des organisations]]

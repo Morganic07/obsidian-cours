@@ -39,4 +39,6 @@ En 4e année, le cours reprend le schéma avec le chiffre de 2025 : sept limites
 
 Voir aussi : [[Anthropocène]], [[Économie circulaire]], [[Théorie du Donut]], [[Érosion de la biodiversité]]
 
-Résumés : [[1 - Culture du vivant|Culture du vivant]], [[3 - Culture du vivant]], [[5 - Culture du vivant]]
+En histoire du design, [[4 - Enjeux critiques de l'IA et du design]] demande si l'on peut concevoir de manière responsable avec des outils d'IA « dont l'empreinte écologique est objectivement incompatible avec les limites planétaires », et appelle les designers à choisir des technologies compatibles avec elles.
+
+Résumés : [[1 - Culture du vivant|Culture du vivant]], [[3 - Culture du vivant]], [[5 - Culture du vivant]], [[4 - Enjeux critiques de l'IA et du design]]

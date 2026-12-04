@@ -1,14 +1,14 @@
 ---
 type: synthese
 tags: [year1, year2, year3, year4]
-maj: 2026-11-24
+maj: 2026-12-04
 ---
 
 **Passage corrigé.** Le passage marqué ✎ a été corrigé : le document d'origine (prise de note ou support) disait autre chose, et une source fiable donne la version écrite ici. La liste ci-dessous indique, page par page, ce que disait le cours et la source de la correction.
 
 ## Corrections par page
 
-328 pages corrigées, 685 corrections (nombre de marques ✎).
+339 pages corrigées, 708 corrections (nombre de marques ✎).
 
 ### Design
 
@@ -26,6 +26,7 @@ maj: 2026-11-24
 - [[2 - De courrier à courriels]] : déplacements « induits par la guerre d'indépendance » aux États-Unis dans la seconde moitié du XIXe siècle → guerre de Sécession (1861-1865) ; l'indépendance date de 1775-1783 ^e-2-de-courrier-a-courriels
 - [[2 - Prise de note de courrier à courriel]] : changement de méthode de lecture présenté comme cause établie → le livre dit qu'il « a probablement facilité » l'évolution ; « ne plus faire de fautes » → ne plus se soucier des fautes, la négligence devient acceptable (chapitre scanné, p. 121) ^e-2-prise-de-note-de-courrier-a-courriel
 - [[Whole Earth Catalog]] : « lancé en 1965 » → premier numéro à l'automne 1968 (Cooper Hewitt, Smithsonian) ^e-whole-earth-catalog
+- [[4 - Enjeux critiques de l'IA et du design]] : entraînement de GPT-3 « environ 10 000 GPU pendant 13 jours, plus de 936 MWh, environ 200 foyers » → 10 000 GPU V100, 14,8 jours, 1 287 MWh, 552 tCO2e, soit quelque 300 foyers à environ 4 MWh par an (Patterson *et al.*, « Carbon Emissions and Large Neural Network Training », 2021, tableau 4) ; filtrage d'ImageNet « 159 catégories gardées sur 2 832 » → 158 (Yang *et al.*, « Towards Fairer Datasets », FAT* 2020) ; ImageNet cofondé par Li Fei-Fei et Olga Russakovsky « à Stanford en 2009 » → lancé par l'équipe de Li Fei-Fei à Princeton, présenté à CVPR 2009 (Deng *et al.*, 2009), Russakovsky coorganisant ensuite le concours ILSVRC ; « Jeff Bezos, PDG d'Amazon » pour des faits postérieurs à 2023 → fondateur et président exécutif, Andy Jassy étant PDG depuis juillet 2021 (Amazon, 2021) ; ouvrage de Casilli publié chez « Média Diffusion » → Seuil, 2019 (bibliographie du chapitre lui-même) ^e-4-enjeux-critiques-de-l-ia-et-du-design
 
 #### [[Cours/Design/Peinture/_index|Peinture]]
 
@@ -409,6 +410,19 @@ maj: 2026-11-24
 - [[1 - gestion financière]] : « PNB = seulement les entreprises françaises sur le sol français » → entreprises françaises en France et à l'étranger, sans les entreprises étrangères installées en France (définition du RNB, ex-PNB, SCN 1993 ; réponse ministérielle à la question AN 14-6812 ; fiche de l'OQLF) ^e-1-gestion-financiere
 - [[Produit intérieur brut]] : même correction sur le PNB ^e-produit-interieur-brut
 - [[Produit national brut]] : même correction ^e-produit-national-brut
+- [[2 - gestion financière]] : « finance de marché = recours au marché d'échange » → recours au marché financier par émission de titres sur le marché primaire (d'émission), le marché d'échange ne finançant pas l'émetteur ; comptabilité générale « système d'information subjective » → système d'information visant une image fidèle (Code de commerce, art. L123-14 ; PCG, règlement ANC 2014-03, art. 121-1) ; « résultat d'exploitation = ce qu'une société a produit » → produits d'exploitation − charges d'exploitation, ce que rapporte l'activité courante (modèle de compte de résultat du PCG) ; « résultat net = bénéfices » → bénéfice ou perte (PCG) ^e-2-gestion-financiere
+- [[Finance de marché]] : même correction sur le marché d'échange ^e-finance-de-marche
+- [[Comptabilité générale]] : même correction sur « subjective » ^e-comptabilite-generale
+- [[Résultat d'exploitation]] : même correction ^e-resultat-d-exploitation
+- [[Résultat net]] : même correction ^e-resultat-net
+
+#### [[Cours/Sciences humaines/Organisations/_index|Organisations]]
+
+- [[1 - Introduction théorie des organisations]] : typologie des interdépendances (pooled, sequential, reciprocal) attribuée à « Tushman & Reilly » → James D. Thompson, *Organizations in Action* (1967), reprise par Tushman et O'Reilly ; Mintzberg « 86 yrs old » → né le 2 septembre 1939, 87 ans en décembre 2026 ; « in 1939, McDonnell Douglas Corporation created first profitable commercial airplane Douglas DC-3 » → Douglas Aircraft Company, premier vol en décembre 1935, en service en 1936, McDonnell Douglas né de la fusion de 1967 (boeing.com, histoire du DC-3) ; Boeing 707 « powered by turbofans » → turboréacteurs simple flux JT3C, turbofans JT3D à partir de 1961 (707-120B) ; « the Egyptian crew » → équipage d'Ethiopian Airlines, vol 302 du 10 mars 2019 (rapport final de l'enquête éthiopienne) ; « nor did Boeing or the FAA ground the aircraft after the second crash » → après le premier accident ; la FAA l'immobilise le 13 mars 2019, trois jours après le second (ordre d'urgence de la FAA du 13 mars 2019) ^e-1-introduction-theorie-des-organisations
+- [[Interdépendances organisationnelles]] : même correction sur l'auteur de la typologie ^e-interdependances-organisationnelles
+- [[Douglas DC-3]] : même correction sur le constructeur et la date ^e-douglas-dc-3
+- [[McDonnell Douglas]] : même correction sur le DC-3 ^e-mcdonnell-douglas
+- [[Turboréacteur]] : même correction sur les moteurs du 707 ^e-turboreacteur
 
 #### [[Cours/Sciences humaines/Philosophie/_index|Philosophie]]
 

@@ -11,3 +11,5 @@ maj: 2026-11-24
 ## Dans le cours
 
 [[7 - Culture du vivant]] : exemples de technosolutionnisme pour contrôler la météo : [[Ensemencement des nuages|ensemencement]] à l'[[Iodure d'argent|iodure d'argent]], [[Neige de culture|canons à neige]], maîtrise du soleil par la [[Gestion du rayonnement solaire|gestion du rayonnement solaire]].
+
+[[4 - Enjeux critiques de l'IA et du design]] : les biais de l'IA « s'inscrivent dans une logique techno-solutionniste » ; le designer doit « refuser le solutionnisme » et réintroduire du discernement dans les discours techno-solutionnistes (voir aussi le « technochauvinisme » de Broussard, [[Artificial Unintelligence]]).

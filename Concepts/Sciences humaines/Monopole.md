@@ -14,4 +14,6 @@ Dans [[6 - design libre]], un groupe d'étudiants parle de « monopoles proprié
 
 Voir aussi : [[Logique du marché]], [[Capitalisme]].
 
-Résumés : [[6 - design libre]]
+[[1 - Introduction théorie des organisations]] (diapositive 34) : le 747 donne à Boeing un monopole sur le segment des gros-porteurs ; Crozier étudie le pouvoir dans un monopole industriel (compléments).
+
+Résumés : [[6 - design libre]], [[1 - Introduction théorie des organisations]]

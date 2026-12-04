@@ -15,4 +15,6 @@ maj: 2026-11-10
 
 Voir aussi : [[Rationalisation]], [[Raison instrumentale]], [[Révolution industrielle]].
 
-Résumés : [[2 - De courrier à courriels]] · [[2 - Prise de note de courrier à courriel]]
+- [[1 - Introduction théorie des organisations]] : Taylor est associé à la coordination « par la procédure » (standardisation des procédés, diapositive 7) ; l'OST est détaillée dans les compléments.
+
+Résumés : [[2 - De courrier à courriels]] · [[2 - Prise de note de courrier à courriel]] · [[1 - Introduction théorie des organisations]]

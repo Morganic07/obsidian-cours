@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [year3]
+tags: [year3, year4]
 aliases: [GPU, carte graphique, Graphics Processing Unit, processeurs graphiques]
 sources: ["[[Raw/Year 3/IA/Cours 1.docx|Cours 1 (IA)]]"]
 maj: 2026-11-08
@@ -19,4 +19,6 @@ Le cours ne le définit pas. [[1 - IA]] ne le nomme que pour affirmer que les IA
 
 Voir aussi : [[TPU]], [[Processeur]], [[Apprentissage profond]], [[Réseau de neurones]], [[Consommation énergétique de l'IA]].
 
-Résumés : [[1 - IA]]
+En histoire du design (Year 4), [[4 - Enjeux critiques de l'IA et du design]] : l'entraînement de [[GPT-3]] a mobilisé environ 10 000 GPU ; les GPU dépendent de métaux comme le [[Lithium|lithium]] et le [[Cobalt|cobalt]] ; [[Nvidia]] et ARM investissent dans des puces plus sobres.
+
+Résumés : [[1 - IA]], [[4 - Enjeux critiques de l'IA et du design]]

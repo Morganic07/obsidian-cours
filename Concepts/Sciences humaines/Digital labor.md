@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [year3]
+tags: [year3, year4]
 aliases: [digital labor, travail numérique, travail du clic, travailleurs du clic, micro-travail]
 sources: ["[[Raw/Year 3/Sémiotique/Cours 2.pptx|Cours 2.pptx]]"]
 maj: 2026-11-08
@@ -16,4 +16,6 @@ Le cours ne nomme pas la notion. Elle précise le « travail invisible et émoti
 
 Voir aussi : [[Travail invisible des utilisateurs]], [[Économie des données]], [[Traces numériques]], [[Capitalisme]]
 
-Résumés : [[2 - sémiotique]]
+En histoire du design (Year 4), [[4 - Enjeux critiques de l'IA et du design]] : l'IA repose sur des « tâcherons » numériques (Casilli, *[[En attendant les robots]]*) et un « travail fantôme » (Gray et Suri, *[[Ghost Work]]*) : annotation d'images, transcription, [[Modération de contenu|modération]], souvent dans le [[Sud global]] ; « une économie du mépris social ».
+
+Résumés : [[2 - sémiotique]], [[4 - Enjeux critiques de l'IA et du design]]

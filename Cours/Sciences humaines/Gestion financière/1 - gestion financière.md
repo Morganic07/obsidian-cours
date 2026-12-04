@@ -3,13 +3,13 @@ type: source
 tags:
   - year4
 sources:
-  - "[[Raw/Year 4/Gestion Financière/Gestion financière.docx|Gestion financière]]"
-maj: 2026-11-08
+  - "[[Raw/Year 4/Gestion Financière/chp1 - Gestion financière.docx|chp1 - Gestion financière.docx]]"
+maj: 2026-12-04
 complet: true
 enrichi: 2026-11-08
 ---
 
-Résumé de [[Raw/Year 4/Gestion Financière/Gestion financière.docx|Gestion financière]], dans [[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]]. La note est très courte (sept notions de vocabulaire économique et financier, sans image) : la fiche reprend tout son contenu et le complète. Les passages ajoutés finissent par ⓘ.
+Résumé de [[Raw/Year 4/Gestion Financière/chp1 - Gestion financière.docx|chp1 - Gestion financière.docx]] (chapitre 1), dans [[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]] ; suite : [[2 - gestion financière]]. La note est très courte (sept notions de vocabulaire économique et financier, sans image) : la fiche reprend tout son contenu et le complète. Les passages ajoutés finissent par ⓘ.
 
 ## 1. Trois types de banque
 

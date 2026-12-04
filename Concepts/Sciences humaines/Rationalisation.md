@@ -16,4 +16,6 @@ maj: 2026-11-10
 
 Voir aussi : [[Impératif de productivité]], [[Accélération sociale]].
 
-Résumés : [[2 - Histoire du design]] · [[2 - De courrier à courriels]] · [[2 - Prise de note de courrier à courriel]]
+- [[1 - Introduction théorie des organisations]] : « l'organisation "réelle" échappe à l'effort de rationalisation et de formalisation » (diapositive 28) ; pour Weber, la bureaucratie est la forme la plus rationnelle d'organisation (compléments).
+
+Résumés : [[2 - Histoire du design]] · [[2 - De courrier à courriels]] · [[2 - Prise de note de courrier à courriel]] · [[1 - Introduction théorie des organisations]]

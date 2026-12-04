@@ -2,6 +2,7 @@
 type: concept
 tags:
   - year2
+  - year4
 aliases:
   - to pitch
 matieres:
@@ -15,4 +16,6 @@ maj: 2026-11-07
 
 Voir aussi : [[Brief]].
 
-Résumés (rapprochement, complément hors du cours) : [[Reyou]]
+En théorie des organisations, l'exercice en deux groupes sur le cas Boeing se restitue « en mode pitch 5 min » ([[1 - Introduction théorie des organisations]], diapositive 40).
+
+Résumés (rapprochement, complément hors du cours) : [[Reyou]] ; [[1 - Introduction théorie des organisations]]

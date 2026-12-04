@@ -14,4 +14,6 @@ Nommé dans le diaporama de management de l'innovation sans définition : le [[V
 
 Notion parente : [[Typologie des innovations]]. Voir aussi : [[Value(s) Design]].
 
-Résumés : [[1 - innovation]]
+Dans les compléments de [[1 - Introduction théorie des organisations]] : l'adhocratie est la configuration adaptée à l'innovation ; le dilemme de l'innovateur (Christensen) et l'ambidextrie (O'Reilly et Tushman) expliquent pourquoi les entreprises établies peinent face aux ruptures.
+
+Résumés : [[1 - innovation]], [[1 - Introduction théorie des organisations]]

@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [year3]
+tags: [year3, year4]
 aliases: [détresse psychologique, mal-être, souffrance psychologique]
 sources: ["[[Raw/Year 3/Projet courts/Santé au travail - fiche ressources.pdf|Santé au travail - fiche ressources.pdf]]"]
 maj: 2026-11-07
@@ -22,4 +22,6 @@ Le module suggéré par la fiche s'ouvre sur la question « qu'est-ce que "souff
 
 Notion parente : [[Santé mentale]]. Voir aussi : [[Burn-out]], [[Risques psychosociaux]], [[Stress au travail]], [[Prévention du suicide]].
 
-Résumés : [[Santé au travail (Projet year 3)]]
+[[1 - Introduction théorie des organisations]] (diapositive 27) : l'organisation « sécrète de la souffrance et des solidarités ».
+
+Résumés : [[Santé au travail (Projet year 3)]], [[1 - Introduction théorie des organisations]]

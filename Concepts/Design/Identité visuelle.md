@@ -2,6 +2,7 @@
 type: concept
 tags:
   - year2
+  - year4
 aliases:
   - corporate identity
   - brandmark
@@ -25,4 +26,6 @@ Termes associés du glossaire :
 
 Voir aussi : [[Typographie]].
 
-Résumés (rapprochement, complément hors du cours) : [[Melvita]], [[Reyou]]
+En théorie des organisations, le nom, le logo, le langage, le look et l'espace sont les « signes », niveau le plus visible de la culture d'une organisation ([[1 - Introduction théorie des organisations]], diapositive 25).
+
+Résumés (rapprochement, complément hors du cours) : [[Melvita]], [[Reyou]] ; [[1 - Introduction théorie des organisations]]

@@ -22,4 +22,6 @@ Le devoir classe les innovations en six types, selon ce qui change, avec deux ex
 
 Détail des cas : [[Raw/Year 4/management de l'innovationb/innovations - Morgane Pina .docx|Douze innovations]]. Outil d'analyse associé : [[Grille du management de la valeur]].
 
-Résumés : [[1 - innovation]]
+En théorie des organisations, le cas du Boeing 737 MAX montre l'intérêt stratégique de présenter un produit comme une innovation incrémentale : Boeing traite le MAX comme une simple évolution du 737 pour éviter formation et examen réglementaire ([[1 - Introduction théorie des organisations]], diapositive 38).
+
+Résumés : [[1 - innovation]], [[1 - Introduction théorie des organisations]]

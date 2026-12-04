@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [year2]
+tags: [year2, year4]
 aliases: [embodied cognition, embodiment]
 sources: ["[[Raw/Year 2/Corps à l'oeuvre/Dernier cours.docx|Dernier cours (Corps à l'oeuvre)]]"]
 maj: 2026-11-08
@@ -18,4 +18,6 @@ Le cours ne la nomme pas. [[2 - corps à l'oeuvre]] affirme que « la tête et l
 
 Voir aussi : [[Posture et sentiment]], [[Émotion et sentiment]], [[Cartésianisme]], [[Mécanique du stress]].
 
-Résumés : [[2 - corps à l'oeuvre]]
+En histoire du design (Year 4), [[4 - Enjeux critiques de l'IA et du design]] : la [[Phénoménologie|phénoménologie du design]] (Aşut et Erdem, 2024) insiste sur l'*embodiment*, la création comme interaction entre un corps vivant, des matériaux et un monde interprété ; l'IA, « sans corps ni vécu », ne peut atteindre cette intelligence incarnée.
+
+Résumés : [[2 - corps à l'oeuvre]], [[4 - Enjeux critiques de l'IA et du design]]

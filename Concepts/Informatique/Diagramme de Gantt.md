@@ -23,4 +23,6 @@ Nommé dans le sujet database (dans Raw/Year 3/ligue football/for me, exclu du m
 
 En Management de l'innovation (Year 4), le diagramme de Gantt figure parmi les outils représentés dans le support du 30 septembre, avec le cycle de vie, la roue de créativité et la matrice de choix des idées, sans plus de détail ([[1 - innovation]]).
 
-Résumés : [[1 - innovation]]
+Dans les compléments de [[1 - Introduction théorie des organisations]] : Henry Gantt, disciple de Taylor, l'invente dans les années 1910, dans le cadre de l'organisation scientifique du travail.
+
+Résumés : [[1 - innovation]], [[1 - Introduction théorie des organisations]]

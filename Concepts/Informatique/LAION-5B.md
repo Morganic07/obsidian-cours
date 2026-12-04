@@ -16,4 +16,6 @@ Le groupe le retient comme exemple potentiel de la partie 4 : l'utilisation mass
 
 Voir aussi : [[Jeu de données d'entraînement]], [[CLIP (modèle)]], [[Licences libres]].
 
-Résumés : [[6 - design libre]]
+En histoire du design, [[4 - Enjeux critiques de l'IA et du design]] cite la description de LAION-5B par ses auteurs (5,85 milliards de paires, dont 2,3 milliards en anglais, 2,2 milliards dans plus de 100 autres langues, 1 milliard sans langue identifiable ; scores de détection des filigranes et des contenus NSFW) pour montrer qu'il reste plus rentable d'aspirer massivement puis de filtrer, sans transparence sur le statut juridique des œuvres.
+
+Résumés : [[6 - design libre]], [[4 - Enjeux critiques de l'IA et du design]]

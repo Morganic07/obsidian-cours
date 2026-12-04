@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [year3]
+tags: [year3, year4]
 aliases: [organisierte Unverantwortlichkeit, organized irresponsibility, organised irresponsibility]
 sources: ["[[Raw/Year 3/Culture du vivant/VIVANT1 DBrowaeys.pdf|VIVANT1 DBrowaeys.pdf]]"]
 maj: 2026-11-08
@@ -18,4 +18,6 @@ VIVANT1 demande au design d'« observer et comprendre les impacts qu'on néglige
 
 Voir aussi : [[Habitabilité]], [[Responsabilité élargie du designer]], [[Principe responsabilité]], [[Anthropocène]]
 
-Résumés : [[3 - Culture du vivant]]
+Dans les compléments de [[1 - Introduction théorie des organisations]] : le cas du Boeing 737 MAX, où chaque décision locale paraît raisonnable sans que personne ne réponde de l'ensemble.
+
+Résumés : [[3 - Culture du vivant]], [[1 - Introduction théorie des organisations]]

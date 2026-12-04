@@ -2,11 +2,13 @@
 type: concept
 tags: [year4]
 aliases: [VA, consommations intermédiaires, consommation intermédiaire, value added]
-sources: ["[[Raw/Year 4/Gestion Financière/Gestion financière.docx|Gestion financière]]"]
-maj: 2026-11-08
+sources: ["[[Raw/Year 4/Gestion Financière/chp1 - Gestion financière.docx|chp1 - Gestion financière.docx]]", "[[Raw/Year 4/Gestion Financière/chp2 - gestion financiere .docx|chp2 - gestion financiere .docx]]"]
+maj: 2026-12-04
 ---
 
-**Définition (complément, hors du cours)** : la valeur ajoutée est la richesse réellement créée par une entreprise : la valeur de sa production moins celle des biens et services qu'elle a achetés et transformés pour produire (les **consommations intermédiaires**).
+**Définition** (d'après [[2 - gestion financière]]) : la valeur ajoutée est la richesse produite pendant le processus de production ; elle se calcule en soustrayant les coûts intermédiaires du total de la production.
+
+**Précision (complément, hors du cours)** : la valeur ajoutée est la richesse réellement créée par une entreprise : la valeur de sa production moins celle des biens et services qu'elle a achetés et transformés pour produire (les **consommations intermédiaires**).
 
 $$\text{valeur ajoutée} = \text{production} - \text{consommations intermédiaires}$$
 
@@ -16,8 +18,10 @@ Additionner les valeurs ajoutées, et non les chiffres d'affaires, évite de com
 
 ## Dans le cours
 
-Le cours ne la nomme pas. Elle apparaît dans les compléments de [[1 - gestion financière]].
+Le chapitre 1 ne la nomme pas ; elle apparaît dans les compléments de [[1 - gestion financière]].
 
-Voir aussi : [[Produit intérieur brut]], [[Coût et prix]].
+[[2 - gestion financière]] : définie dans le chapitre 2, après le [[Chiffre d'affaires|chiffre d'affaires]] ; au [[Compte de résultat|compte de résultat]], elle se lit dans les [[Soldes intermédiaires de gestion|soldes intermédiaires de gestion]] (complément).
 
-Résumés : [[1 - gestion financière]]
+Voir aussi : [[Produit intérieur brut]], [[Coût et prix]], [[Chiffre d'affaires]].
+
+Résumés : [[1 - gestion financière]] · [[2 - gestion financière]]

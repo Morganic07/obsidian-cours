@@ -16,4 +16,6 @@ Voir aussi : [[Annuaire web]], [[PageRank]].
 
 [[1 - Histoire du design]] : résumé des images commentées de fin de document (AltaVista et Lycos indexaient le Web par des robots).
 
-Résumés : [[2 - Histoire du design]] · [[1 - Histoire du design]]
+[[4 - Enjeux critiques de l'IA et du design]] (note 31) : le *crawling* découvre et indexe les pages en suivant les liens, à distinguer du *scraping* ([[Moissonnage du web]]) ; [[Cloudflare]] a annoncé en 2025 bloquer par défaut les *crawlers* de l'IA.
+
+Résumés : [[2 - Histoire du design]] · [[1 - Histoire du design]] · [[4 - Enjeux critiques de l'IA et du design]]

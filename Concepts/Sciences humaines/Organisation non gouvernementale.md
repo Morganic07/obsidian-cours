@@ -12,4 +12,6 @@ maj: 2026-11-10
 
 Dans [[6 - design libre]], [[CocoMaterial]] fournit gratuitement des illustrations inclusives aux ONG locales qui n'ont pas les moyens de financer des créations graphiques ([[Intérêt général]]).
 
-Résumés : [[6 - design libre]]
+[[1 - Introduction théorie des organisations]] (diapositive 17) : l'ONG est, avec le monastère, l'exemple de l'organisation missionnaire de Mintzberg, coordonnée par contrôle normatif.
+
+Résumés : [[6 - design libre]], [[1 - Introduction théorie des organisations]]

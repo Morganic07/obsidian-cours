@@ -1,8 +1,8 @@
 ---
 type: concept
-tags: [year2]
+tags: [year2, year4]
 aliases: [HPC, high-performance computing]
-matieres: [Operating System]
+matieres: [Operating System, organisations]
 sources: ["[[1 - OS|OS - chp 1]]"]
 maj: 2026-11-06
 ---
@@ -11,4 +11,6 @@ Certains clusters servent au calcul haute performance (HPC), pour des calculs co
 
 Notion parente : [[Système en grappe (cluster)]].
 
-Résumés : [[1 - OS]]
+En théorie des organisations, l'organigramme de NVIDIA compte un vice-président « Hyperscale & HPC » dans la grappe centres de données et IA ([[1 - Introduction théorie des organisations]], diapositive 4).
+
+Résumés : [[1 - OS]], [[1 - Introduction théorie des organisations]]

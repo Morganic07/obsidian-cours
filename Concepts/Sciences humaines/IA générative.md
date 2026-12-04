@@ -20,4 +20,6 @@ maj: 2026-11-08
 
 Voir aussi : [[IA sémantique]], [[Système expert]], [[Hallucination (IA)]], [[Licence anti-IA]], [[IA slop]], [[Droit d'auteur et IA]].
 
-Résumés : [[6 - design libre]], [[4 - Culture du vivant]]
+**Histoire du design** : [[4 - Enjeux critiques de l'IA et du design]] la définit comme la troisième notion du champ de l'IA, construite sur les réseaux de neurones profonds : des systèmes comme [[ChatGPT]], [[DALL-E]] ou [[Midjourney]] « ne se contentent plus de classer ou de reconnaître, mais produisent du contenu inédit » (textes, images, sons, vidéos, code) à partir d'une requête en langage naturel. Le texte en analyse les coûts cachés (travail du clic, énergie, eau, droit d'auteur) et les effets sur le métier de designer.
+
+Résumés : [[6 - design libre]], [[4 - Culture du vivant]], [[4 - Enjeux critiques de l'IA et du design]]

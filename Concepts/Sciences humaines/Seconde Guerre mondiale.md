@@ -14,4 +14,6 @@ maj: 2026-11-10
 
 Voir aussi : [[Cybernétique]], [[Radar]], [[Enigma]], [[Office of Scientific Research and Development]], [[Radiation Laboratory]], [[Guerre froide]].
 
-Résumés : [[1 - Histoire du design]]
+[[1 - Introduction théorie des organisations]] (diapositive 33) : Boeing produit surtout des avions militaires (B-17, B-29), plus de 350 par mois au printemps 1944, en grande partie par des femmes.
+
+Résumés : [[1 - Histoire du design]], [[1 - Introduction théorie des organisations]]

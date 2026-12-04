@@ -3,8 +3,8 @@ type: concept
 tags: [year4]
 aliases: [action (finance), obligation (finance), titre financier, titres financiers, dividende, coupon, stock and bond]
 matieres: [Gestion financière]
-sources: ["[[Raw/Year 4/Gestion Financière/Gestion financière.docx|Gestion financière]]"]
-maj: 2026-11-08
+sources: ["[[Raw/Year 4/Gestion Financière/chp1 - Gestion financière.docx|chp1 - Gestion financière.docx]]", "[[Raw/Year 4/Gestion Financière/chp2 - gestion financiere .docx|chp2 - gestion financiere .docx]]"]
+maj: 2026-12-04
 ---
 
 **Définition (complément, hors du cours)** : l'action et l'obligation sont les deux grands **titres financiers** échangés sur les [[Marché financier|marchés financiers]].
@@ -22,8 +22,10 @@ maj: 2026-11-08
 
 ## Dans le cours
 
-Le cours ne les nomme pas. Elles apparaissent dans les compléments de [[1 - gestion financière]].
+Le chapitre 1 ne les nomme pas ; elles apparaissent dans les compléments de [[1 - gestion financière]].
 
-Voir aussi : [[Marché financier]], [[Bilan comptable]].
+[[2 - gestion financière]] : le chapitre 2 les cite comme les titres échangés sur le marché (« titres sur le marché : actions et obligations »), sans définition, à côté des marchés primaire et secondaire et de la [[Finance de marché|finance de marché]].
 
-Résumés : [[1 - gestion financière]]
+Voir aussi : [[Marché financier]], [[Bilan comptable]], [[Finance intermédiée]].
+
+Résumés : [[1 - gestion financière]] · [[2 - gestion financière]]

@@ -14,4 +14,6 @@ Pas nommé : cité en complément dans [[6 - Culture du vivant]], pour illustrer
 
 Voir aussi : [[Conception centrée utilisateur]], [[Design thinking]].
 
-Résumés : [[6 - Culture du vivant]]
+Dans les compléments de [[1 - Introduction théorie des organisations]] : Herbert Simon, auteur de la notion de rationalité limitée (diapositive 21), est aussi celui des sciences de l'artificiel.
+
+Résumés : [[6 - Culture du vivant]], [[1 - Introduction théorie des organisations]]

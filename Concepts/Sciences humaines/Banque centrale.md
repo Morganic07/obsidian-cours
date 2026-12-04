@@ -2,7 +2,7 @@
 type: concept
 tags: [year4]
 aliases: [banques centrales, BCE, Banque centrale européenne, Banque de France, Eurosystème, central bank]
-sources: ["[[Raw/Year 4/Gestion Financière/Gestion financière.docx|Gestion financière]]"]
+sources: ["[[Raw/Year 4/Gestion Financière/chp1 - Gestion financière.docx|chp1 - Gestion financière.docx]]"]
 maj: 2026-11-10
 ---
 

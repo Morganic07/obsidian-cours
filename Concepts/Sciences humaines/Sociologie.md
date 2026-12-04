@@ -14,4 +14,6 @@ maj: 2026-11-10
 
 Voir aussi : [[Anthropologie]], [[Sciences cognitives]].
 
-Résumés : [[1 - Histoire du design]]
+[[1 - Introduction théorie des organisations]] : la théorie des organisations emprunte à la sociologie (compléments) ; référence « History and sociology in the work of Max Weber » (diapositive 30).
+
+Résumés : [[1 - Histoire du design]], [[1 - Introduction théorie des organisations]]

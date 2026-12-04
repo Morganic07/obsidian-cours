@@ -4,6 +4,7 @@ tags:
   - year1
   - year2
   - year3
+  - year4
 aliases:
   - UX design
   - UX
@@ -35,4 +36,6 @@ UX design = *user experience* = design de l'expérience utilisateur. Designer qu
 
 Voir aussi : [[Affordance]], [[Design d'interface]], [[Parcours utilisateur]], [[Accessibilité]], [[Ergonomie]], [[Recherche utilisateur]], [[Test utilisateur]], [[Analyse techno-sémiotique]].
 
-Résumés : [[1 - corps à l'oeuvre]], [[1 - UX]], [[2 - sémiotique]], [[Santé au travail (Projet year 3)]]
+- **Histoire du design** (Year 4) : les designers UX, « médiateurs entre les services numériques et leurs usagers », jouent un rôle clé pour diversifier les méthodes de conception de l'IA et en interroger l'impact social, écologique et éthique ([[4 - Enjeux critiques de l'IA et du design]], [[MLUX]]).
+
+Résumés : [[1 - corps à l'oeuvre]], [[1 - UX]], [[2 - sémiotique]], [[Santé au travail (Projet year 3)]], [[4 - Enjeux critiques de l'IA et du design]]

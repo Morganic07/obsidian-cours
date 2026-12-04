@@ -9,7 +9,8 @@ sources:
   - "[[2 - Prise de note de courrier à courriel|chp2 - prise de note de courrier à couriel]]"
   - "[[3 - Histoire du design|chp3 - cours]]"
   - "[[3 - these de Simondon|chp3 - these de Simondon]]"
-maj: 2026-11-24
+  - "[[4 - Enjeux critiques de l'IA et du design|chp4 - enjeux critiques de l'IA et du design]]"
+maj: 2026-12-04
 ---
 
 Histoire du design et interactions (4e année) : une histoire culturelle du numérique, des origines militaires et cybernétiques du réseau jusqu'au Web et aux formes actuelles de la communication écrite. Fil conducteur : la tension entre l'usage de l'information pour **contrôler** et l'usage des réseaux pour **s'émanciper**, et la place de l'interface dans l'appropriation sociale des techniques.
@@ -26,6 +27,7 @@ C'est une autre matière que [[Cours/Design/HDA/_index|HDA]] (histoire du design
 | [[2 - Prise de note de courrier à courriel\|chp2 - prise de note de courrier à couriel]] | Synthèse du chapitre scanné en trois rubriques (culture générale, problèmes, idées fortes) | [[2 - Prise de note de courrier à courriel\|Résumé]] |
 | [[3 - Histoire du design\|chp3 - cours]] | Chapitre 3 (titré « Chapitre 5 ») : des origines militaires et de la contre-culture à l'Internet grand public (modem, AOL, Netscape, annuaires, IRC et ICQ, Gore Bill, NetDay), première bannière publicitaire, sites et logiciels pour enfants (Nick.com, Yahooligans, KidsCom, Encarta, Club Penguin), Web 2.0 et économie de l'attention | [[3 - Histoire du design\|Résumé]] |
 | [[3 - these de Simondon\|chp3 - these de Simondon]] | Extrait scanné de Simondon, *Du mode d'existence des objets techniques* (1958), p. 125-165 : statut de minorité (artisan, savoir implicite d'enfance, initiation) et de majorité (ingénieur, savoir rationnel d'adulte) de l'objet technique, l'encyclopédisme en trois étapes (Renaissance, Encyclopédie, cybernétique), le schéma contre le mot, la synthèse éducative par la théorie de l'information | [[3 - these de Simondon\|Résumé]] |
+| [[4 - Enjeux critiques de l'IA et du design\|chp4 - enjeux critiques de l'IA et du design]] | Chapitre scanné d'un ouvrage collectif (« Quel futur pour le design ? », partie *Manifestes*, p. 167-196) : l'IA comme « automatisation cognitive » (Chollet) ; biais et dynamiques de pouvoir (ImageNet, Word2Vec, homogénéité des équipes, GAFAM) ; coûts cachés (travail du clic, énergie et eau des *data centers*, extractivisme, droit d'auteur, *fair use*, effondrement de modèle) ; le design face à l'IA (créativité selon Boden, savoir tacite, technoféodalisme, SLM et RAG, MLUX) | [[4 - Enjeux critiques de l'IA et du design\|Résumé]] |
 
 ## Concepts
 
@@ -47,6 +49,12 @@ C'est une autre matière que [[Cours/Design/HDA/_index|HDA]] (histoire du design
 - **Image, mot et médias (Simondon)** : [[Civilisation de l'image]], [[Schéma (représentation)]], [[Imprimerie]], [[Gravure]], [[Héraldique]], [[Radiodiffusion]], [[Cinéma]], [[Télévision]], [[Radar]], [[Oscilloscope]], [[Slogan]], [[Esthétique (philosophie)]], [[Catharsis]]
 - **Cybernétique et savoirs (Simondon)** : [[Cybernetics (livre)]], [[Discours de la méthode]], [[Finalisme]], [[Déterminisme]], [[Ergonomie]], [[Physiologie]], [[Phonétique]], [[Sémantique]], [[Analyse numérique]], [[Géométrie]], [[Pascaline]], [[Psychologie sociale]], [[Doxa]]
 - **Culture (Simondon)** : [[Génie du christianisme]], [[Les Femmes savantes]], [[Les Mines de Falun]], [[Romantisme]], [[Genre didactique]]
+- **Ce qu'on appelle IA (chp4)** : [[Intelligence artificielle]], [[Automatisation cognitive]], [[Intelligence]], [[Erreur de catégorie]], [[Automatisation]], [[Apprentissage automatique]], [[Apprentissage profond]], [[IA générative]], [[Modèle prédictif]], [[Vision par ordinateur]], [[Traitement automatique du langage naturel]], [[Reconnaissance vocale]], [[Robotique]], [[Réseau de neurones]], [[Transformer (IA)]], [[Grand modèle de langage]], [[GPT-3]], [[ChatGPT]], [[DALL-E]], [[Midjourney]], [[Réseau antagoniste génératif]], [[Modèle de diffusion]], [[Annotation des données]], [[Plongement lexical]], [[Interface de programmation]], [[Données massives]], [[Données synthétiques]], [[Effondrement de modèle]], [[Petit modèle de langage]], [[Génération augmentée par récupération]], [[LLaMA]], [[Mistral AI]], [[Hallucination (IA)]], [[Prompt (IA)]]
+- **Biais et pouvoir (chp4)** : [[Non-neutralité des objets techniques]], [[Biais algorithmique]], [[Stéréotype]], [[Genre (sciences sociales)]], [[Féminisme]], [[Division sexuelle du travail]], [[Intersectionnalité]], [[Classe sociale]], [[Eurocentrisme]], [[Hégémonie culturelle]], [[ImageNet]], [[WordNet]], [[Taxonomie]], [[Violence symbolique]], [[Reconnaissance faciale]], [[Clearview AI]], [[Technosolutionnisme]], [[Technocratie]], [[Demande solvable]], [[Publicité ciblée]], [[Justice sociale]], [[Sud global]], [[Fracture numérique]], [[Colonialisme numérique]], [[Savoirs situés]]
+- **Coûts cachés de l'IA (chp4)** : [[Digital labor]], [[Modération de contenu]], [[Externalisation (entreprise)]], [[Centre de données]], [[Cloud computing]], [[Processeur graphique]], [[Consommation énergétique de l'IA]], [[Réseau électrique]], [[Empreinte eau]], [[Three Mile Island]], [[Extractivisme]], [[Métaux critiques]], [[Lithium]], [[Cobalt]], [[Chaîne d'approvisionnement]], [[Enceinte connectée]], [[Limites planétaires]], [[Propriété intellectuelle]], [[Droit d'auteur]], [[Droit d'auteur et IA]], [[Fair use]], [[Parasitisme économique]], [[Common Crawl]], [[LAION-5B]], [[Moissonnage du web]], [[Robot d'indexation]], [[Filigrane numérique]]
+- **Acteurs (chp4)** : [[Plateforme numérique]] (GAFAM), [[Amazon (entreprise)]], [[OpenAI]], [[Anthropic]], [[Stability AI]], [[Nvidia]], [[Arm (entreprise)]], [[Cloudflare]], [[Adobe]], [[Canva]], [[Notion (logiciel)]], [[DaVinci Resolve]], [[The Washington Post]], [[The New York Times]], [[Axel Springer]], [[Condé Nast]], [[News Corp]]
+- **Œuvres citées (chp4)** : [[Atlas of AI]], [[Anatomy of an AI System]], [[Excavating AI]], [[Weapons of Math Destruction]], [[Ghost Work]], [[En attendant les robots]], [[Artificial Unintelligence]], [[Race After Technology]], [[Gender Shades]], [[Les mains, les outils, les armes]], [[À bout des flux]], [[Subprime Attention Crisis]], [[The Design of Everyday Things]], [[The Language of New Media]]
+- **Le design face à l'IA (chp4)** : [[Créativité]], [[Connaissance tacite]], [[Praticien réflexif]], [[Design thinking]], [[Phénoménologie]], [[Cognition incarnée]], [[Problème complexe]], [[Expérience utilisateur]], [[MLUX]], [[Design spéculatif]], [[Design inclusif]], [[Design Justice]], [[Technoféodalisme]], [[Rente (économie)]], [[Souveraineté numérique]], [[Logiciel libre]]
 - **Ajoutés par l'enrichissement** : [[Société de contrôle]], [[Théorie de l'information]]
 
 Les fiches sont enrichies de compléments hors du cours (passages marqués ⓘ).
@@ -57,6 +65,8 @@ Les fiches sont enrichies de compléments hors du cours (passages marqués ⓘ).
 - [[1 - Histoire du design]] : les deux univers de l'après-guerre, cybernétique (information, système, contrôle) et Beat Generation (liberté, expérience, émancipation), et leur rencontre dans la baie de San Francisco.
 - [[1 - Histoire du design]] : les dates de la frise (1932, 1949, 1954, 1959, 1982, 1984) et les personnages associés.
 - [[1 - Histoire du design]] : la thèse de Church-Turing date des travaux de 1936 (son nom, de 1952) ; le Whole Earth Catalog paraît en 1968.
+- [[4 - Enjeux critiques de l'IA et du design]] : la thèse (l'IA comme automatisation cognitive, construction sociale et politique), la chaîne de production en cinq étapes, et les trois types de créativité de Boden (combinatoire, exploratoire, transformationnelle).
+- [[4 - Enjeux critiques de l'IA et du design]] : les ordres de grandeur corrigés de l'entraînement de GPT-3 (environ 10 000 GPU, 14,8 jours, 1 287 MWh) et le filtrage d'ImageNet (158 catégories gardées sur 2 832).
 
 ## Liens avec les autres matières
 

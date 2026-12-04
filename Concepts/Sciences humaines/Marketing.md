@@ -14,4 +14,6 @@ maj: 2026-11-10
 
 Voir aussi : [[Relations publiques]], [[Profilage des consommateurs]], [[Société de consommation]], [[Économie de l'attention]].
 
-Résumés : [[5 - Culture du vivant]]
+[[1 - Introduction théorie des organisations]] (diapositive 2) : une direction marketing et ventes dans les organigrammes fonctionnel et divisionnel.
+
+Résumés : [[5 - Culture du vivant]], [[1 - Introduction théorie des organisations]]

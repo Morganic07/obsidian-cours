@@ -12,6 +12,8 @@ maj: 2026-11-10
 
 Dans [[6 - design libre]], un groupe d'étudiants note qu'héberger des bibliothèques de textures 8K, des forges collaboratives et des modèles d'IA exige des data centers très lourds, et demande si les communs numériques restent des « biens communs » s'ils épuisent les ressources de la planète ([[Terres rares]], eau, énergie).
 
+[[4 - Enjeux critiques de l'IA et du design]] : l'IA générative amplifie la charge des *data centers* sur les [[Réseau électrique|réseaux électriques]] et sur l'eau de refroidissement ([[Empreinte eau]]) ; aux États-Unis (Géorgie, Ohio), leur implantation tend les réseaux et les réserves d'eau potable, et d'anciennes centrales sont réactivées ([[Three Mile Island]]).
+
 Voir aussi : [[Cloud computing]], [[Serveur web]], [[Agence internationale de l'énergie]].
 
-Résumés : [[6 - design libre]]
+Résumés : [[6 - design libre]], [[4 - Enjeux critiques de l'IA et du design]]

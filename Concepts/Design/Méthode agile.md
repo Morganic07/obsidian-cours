@@ -2,6 +2,7 @@
 type: concept
 tags:
   - year2
+  - year4
 aliases:
   - agile
   - sprint
@@ -27,4 +28,6 @@ Termes associés du glossaire :
 
 Voir aussi : [[Prototype]].
 
-Résumés (rapprochement, complément hors du cours) : [[Santé au travail (Projet year 3)]]
+En théorie des organisations, les compléments de [[1 - Introduction théorie des organisations]] rapprochent les quatre principes de gouvernance numérique pour l'agilité (diapositive 29) des méthodes agiles.
+
+Résumés (rapprochement, complément hors du cours) : [[Santé au travail (Projet year 3)]] ; [[1 - Introduction théorie des organisations]]

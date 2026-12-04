@@ -12,6 +12,8 @@ maj: 2026-11-10
 
 [[1 - Histoire du design]] : la cybernétique appliquée à la société prépare « les débats futurs sur l'informatique, les réseaux, les données et le contrôle social » ; Huxley est associé au contrôle social, et la deuxième partie du sommaire s'intitule « Contester la société de contrôle ».
 
+[[1 - Introduction théorie des organisations]] : les rites de l'organisation sont parfois des dispositifs managériaux, « modalités d'incitation et de contrôle des comportements » (diapositive 26).
+
 Voir aussi : [[Contrôle (cybernétique)]], [[Surveillance de masse]], [[Conformisme]], [[Propagande]].
 
-Résumés : [[1 - Histoire du design]]
+Résumés : [[1 - Histoire du design]], [[1 - Introduction théorie des organisations]]

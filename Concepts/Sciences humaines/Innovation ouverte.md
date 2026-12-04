@@ -22,4 +22,6 @@ Le cours ne la nomme pas. Elle apparaît dans les compléments de [[1 - innovati
 
 Voir aussi : [[Value(s) Design]], [[Grille du management de la valeur]], [[Partie prenante]]
 
-Résumés : [[1 - innovation]]
+Elle apparaît aussi dans les compléments de [[1 - Introduction théorie des organisations]] : les « permeable boundaries » de la gouvernance numérique (diapositive 29) ouvrent l'organisation aux partenaires et aux start-up.
+
+Résumés : [[1 - innovation]], [[1 - Introduction théorie des organisations]]

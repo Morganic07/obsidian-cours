@@ -2,6 +2,7 @@
 type: concept
 tags:
   - year2
+  - year4
 aliases:
   - automation bias
   - biais d'automatisme
@@ -23,6 +24,8 @@ Il a d'abord été étudié en aviation (pilotes face aux automatismes du cockpi
 
 Le cours ne le nomme pas. Il apparaît dans les compléments de [[7 - philo]], à propos de l'IA d'aide à la décision militaire : selon le cours, elle accélère la décision humaine et influe sur le nombre d'attaques, et n'est donc pas neutre ; le biais d'automatisation est l'un des mécanismes de cette influence.
 
+Il apparaît aussi dans les compléments de [[1 - Introduction théorie des organisations]], à propos du Boeing 737 MAX : Boeing supposait que les pilotes reprendraient la main en quelques secondes sur une automatisation (le MCAS) qu'on ne leur avait pas expliquée.
+
 Voir aussi : [[Biais cognitif]], [[Cybernétique]], [[Biais de confirmation]].
 
-Résumés : [[7 - philo]]
+Résumés : [[7 - philo]], [[1 - Introduction théorie des organisations]]

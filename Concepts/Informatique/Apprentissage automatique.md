@@ -20,4 +20,6 @@ maj: 2026-11-10
 
 Notion parente : [[Approche symbolique et connexionniste]]. Voir aussi : [[Apprentissage supervisé]], [[Apprentissage non supervisé]], [[Apprentissage par renforcement]], [[Apprentissage profond]], [[Fouille de données]].
 
-Résumés : [[1 - IA|Cours 1 (IA)]], [[1 - pdf du prof]], [[1 - Histoire du design]]
+[[4 - Enjeux critiques de l'IA et du design]] : le *machine learning* désigne des systèmes capables d'apprendre à partir de données, labellisées ou non, pour modéliser des régularités récurrentes (*patterns*) et faire des prédictions ([[Modèle prédictif]]) ; ses biais reproduisent les stéréotypes sociaux ([[Biais algorithmique]]).
+
+Résumés : [[1 - IA|Cours 1 (IA)]], [[1 - pdf du prof]], [[1 - Histoire du design]], [[4 - Enjeux critiques de l'IA et du design]]

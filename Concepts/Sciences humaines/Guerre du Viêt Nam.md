@@ -14,4 +14,6 @@ maj: 2026-11-10
 
 Voir aussi : [[Mouvement hippie]], [[Mouvement des droits civiques]].
 
-Résumés : [[1 - Histoire du design]]
+[[1 - Introduction théorie des organisations]] (diapositive 34) : au début des années 1970, la baisse des dépenses militaires liées à la guerre réduit les commandes d'avions militaires à Boeing.
+
+Résumés : [[1 - Histoire du design]], [[1 - Introduction théorie des organisations]]

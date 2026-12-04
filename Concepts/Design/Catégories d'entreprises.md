@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [year3]
+tags: [year3, year4]
 aliases: [TPE, PME, ETI, microentreprise, grande entreprise]
 sources: ["[[Raw/Year 3/Projet courts/Santé au travail - brief.pdf|Santé au travail - brief.pdf]]"]
 maj: 2026-11-07
@@ -21,6 +21,8 @@ Un groupe est un ensemble de sociétés contrôlées par une même tête de grou
 
 Le brief du projet court « santé au travail » ouvre ses questions de recherche par les entreprises : « qu'est-ce qui distingue les entreprises (TPE, PME, groupes…) entre elles ? Quels types d'entreprises existent en France aujourd'hui ? Quelles évolutions ces 30 à 40 dernières années ? ». Il ne donne pas de réponse : c'est le programme de la phase 1 ([[Santé au travail (Projet year 3)]]).
 
+[[1 - Introduction théorie des organisations]] : la PME avec supervision directe du patron est l'exemple de la structure simple de Mintzberg (diapositive 12) ; les organisations de grande taille et les grandes entreprises diversifiées illustrent les bureaucraties et la structure divisionnalisée.
+
 Voir aussi : [[Secteurs d'activité]], [[Comité social et économique]], [[Partie prenante]].
 
-Résumés : [[Santé au travail (Projet year 3)]]
+Résumés : [[Santé au travail (Projet year 3)]], [[1 - Introduction théorie des organisations]]

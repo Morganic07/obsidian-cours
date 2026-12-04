@@ -3,6 +3,7 @@ type: concept
 tags:
   - year2
   - year3
+  - year4
 aliases:
   - savoir situé
 sources:
@@ -22,4 +23,6 @@ Nommés sans définition dans deux cours :
 
 Voir aussi : [[Design centré vivant]], [[Réflexivité]].
 
-Résumés : [[1 - Ethnographie visuelle]], [[1 - sémiotique]]
+- **Histoire du design** (Year 4) : la recherche en IA, concentrée en Amérique du Nord et en Chine, marginalise les chercheurs du [[Sud global]] « et leurs perspectives situées » ; un design éthique doit « valoriser les savoirs situés » ([[4 - Enjeux critiques de l'IA et du design]]).
+
+Résumés : [[1 - Ethnographie visuelle]], [[1 - sémiotique]], [[4 - Enjeux critiques de l'IA et du design]]

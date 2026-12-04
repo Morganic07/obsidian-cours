@@ -2,7 +2,7 @@
 type: concept
 tags: [year3, year4]
 aliases: [imaginaire du futur, imaginaires du futur, imaginaire collectif, imaginaire de la mobilité, imaginaires contemporains, imaginaires utopiques, imaginaires dystopiques, imaginaire du numérique, mythes directeurs, motifs dominants, imaginaire du futur en panne]
-matieres: [SHS, Sémiotique]
+matieres: [SHS, Sémiotique, organisations]
 sources: ["[[Raw/Year 3/SHS/Cours/imaginaire_automobile_futur_smaller.pdf|imaginaire_automobile_futur_smaller.pdf]]", "[[Raw/Year 3/Sémiotique/Cours 2.pptx|Cours 2.pptx]]"]
 maj: 2026-11-10
 ---
@@ -24,4 +24,6 @@ Trois angles : l'histoire (les images du futur reflètent le présent de leur é
 
 En histoire du design (Year 4), [[1 - Histoire du design]] parle de l'« imaginaire futur du réseau » : la route de la Beat Generation (circulation, connexion, absence de centre) et la communauté sans autorité centrale le préfigurent ; *Neuromancer* fait naître un imaginaire cyberpunk.
 
-Résumés : [[2 - imaginaires du futur|imaginaire_automobile_futur_smaller]], [[2 - sémiotique]], [[1 - Histoire du design]]
+En théorie des organisations (Year 4), [[1 - Introduction théorie des organisations]] fait de l'« imaginaire partagé » le niveau le plus profond, invisible et inconscient, de la culture d'une organisation : représentations partagées de l'organisation, de son environnement, du métier, de la structure du pouvoir (diapositive 25).
+
+Résumés : [[2 - imaginaires du futur|imaginaire_automobile_futur_smaller]], [[2 - sémiotique]], [[1 - Histoire du design]], [[1 - Introduction théorie des organisations]]

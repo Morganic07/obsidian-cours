@@ -14,4 +14,6 @@ maj: 2026-11-24
 
 Voir aussi : [[Intuition]], [[Techniques du corps]], [[Apprentissage (métier)]].
 
-Résumés : [[3 - these de Simondon]]
+[[4 - Enjeux critiques de l'IA et du design]] : chez Schön ([[Praticien réflexif]]) et Cross ([[Design thinking]]), le savoir tacite du designer est « un savoir incorporé, difficilement verbal, qui se construit dans l'itération, la friction, l'ambiguïté » : « ce type de connaissance ne se programme pas. Il s'éprouve. »
+
+Résumés : [[3 - these de Simondon]], [[4 - Enjeux critiques de l'IA et du design]]

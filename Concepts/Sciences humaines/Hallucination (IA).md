@@ -13,4 +13,6 @@ Risque propre à l'[[IA générative]] probabiliste selon les notes SHS d'un gro
 
 Notion parente : [[IA générative]]. Voir aussi : [[Système expert]], [[Grand modèle de langage]].
 
-Résumés : [[6 - design libre]], [[1 - IA]]
+En histoire du design (Year 4), [[4 - Enjeux critiques de l'IA et du design]] : les [[Petit modèle de langage|petits modèles]] associés au [[Génération augmentée par récupération|RAG]] réduisent les hallucinations ; mais ces « erreurs par définition » sont aussi « souvent les moments les plus révélateurs » du processus créatif, face à des réponses trop lisses.
+
+Résumés : [[6 - design libre]], [[1 - IA]], [[4 - Enjeux critiques de l'IA et du design]]

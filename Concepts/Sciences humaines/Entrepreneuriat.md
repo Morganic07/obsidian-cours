@@ -14,4 +14,6 @@ maj: 2026-11-10
 
 Voir aussi : [[Idéologie californienne]], [[Libertarianisme]], [[Entrepreneur de soi]].
 
-Résumés : [[2 - Histoire du design]]
+[[1 - Introduction théorie des organisations]] : l'organisation est « la "chose" de l'entrepreneur qui pour atteindre son objectif doit embaucher des salariés » (diapositive 27) ; la structure simple est celle de la jeune entreprise dirigée par son fondateur (compléments).
+
+Résumés : [[2 - Histoire du design]], [[1 - Introduction théorie des organisations]]

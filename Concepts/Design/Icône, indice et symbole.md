@@ -26,4 +26,6 @@ Voir aussi : [[Signe (sémiotique)]], [[Sémiotique]], [[Design d'interface]], [
 
 Dans les compléments de [[3 - culture du soin]] : les indices que le sage chinois apprend à lire (brumes, bourgeons, fissures de la roche) sont des indices au sens de Peirce, mais tournés vers ce qui vient plutôt que vers la trace de ce qui est passé.
 
-Résumés : [[1 - sémiotique]], [[3 - culture du soin]]
+[[1 - Introduction théorie des organisations]] (diapositive 25) : les symboles font partie des supports symboliques de la culture d'une organisation, avec les mythes, héros, tabous et rites.
+
+Résumés : [[1 - sémiotique]], [[3 - culture du soin]], [[1 - Introduction théorie des organisations]]

@@ -14,4 +14,6 @@ maj: 2026-11-10
 
 Voir aussi : [[Entrepreneuriat]], [[Silicon Valley]].
 
-Résumés : [[2 - Histoire du design]]
+[[1 - Introduction théorie des organisations]] (diapositive 16) : la start-up est l'exemple de l'adhocratie de Mintzberg, coordonnée par ajustement mutuel.
+
+Résumés : [[2 - Histoire du design]], [[1 - Introduction théorie des organisations]]

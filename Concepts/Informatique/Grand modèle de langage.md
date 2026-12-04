@@ -22,4 +22,6 @@ Voir aussi : [[IA générative]], [[Token (IA)]], [[Transformer (IA)]], [[Prompt
 
 En histoire du design (Year 4), [[1 - Histoire du design]] : complément sur l'effet ELIZA, qui se pose de nouveau avec les agents conversationnels fondés sur ces modèles.
 
-Résumés : [[1 - IA]], [[1 - Histoire du design]]
+[[4 - Enjeux critiques de l'IA et du design]] : les LLM (comme [[ChatGPT]]) reproduisent des stéréotypes de genre ; leur empreinte énergétique et hydrique est « insoutenable à l'échelle planétaire » ; le texte leur oppose les [[Petit modèle de langage|petits modèles de langage]] associés au [[Génération augmentée par récupération|RAG]].
+
+Résumés : [[1 - IA]], [[1 - Histoire du design]], [[4 - Enjeux critiques de l'IA et du design]]

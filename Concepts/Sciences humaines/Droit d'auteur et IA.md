@@ -2,6 +2,7 @@
 type: concept
 tags:
   - year3
+  - year4
 aliases:
   - copyright et IA
   - AI copyright
@@ -42,4 +43,8 @@ Le cours est une présentation de 2023 à 2025 : le droit évolue.
 
 Voir aussi : [[Domaine public]], [[Prompt (IA)]], [[Licence anti-IA]], [[Creative Commons]], [[Règlement européen sur l'IA]]
 
-Résumé : [[1 - IA|Cours 1 (IA)]]
+## Histoire du design (Year 4)
+
+[[4 - Enjeux critiques de l'IA et du design]] : les modèles génératifs sont entraînés sur des œuvres collectées sans consentement ([[Common Crawl]], [[LAION-5B]], [[Moissonnage du web]]) ; les entreprises américaines invoquent le [[Fair use|*fair use*]] ; des artistes poursuivent [[OpenAI]], [[Anthropic]] ou [[Stability AI]] pour violation du [[Droit d'auteur|droit d'auteur]] et [[Parasitisme économique|parasitisme]], tandis que des éditeurs négocient une rémunération. La question devient celle de la valeur du travail créatif humain dans une économie automatisée.
+
+Résumés : [[1 - IA|Cours 1 (IA)]], [[4 - Enjeux critiques de l'IA et du design]]

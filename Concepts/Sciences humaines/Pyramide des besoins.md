@@ -2,6 +2,7 @@
 type: concept
 tags:
   - year3
+  - year4
 aliases:
   - pyramide de la création des besoins
 sources:
@@ -17,4 +18,6 @@ Nommée dans le dernier cours sans définition. Le cours dit la « pyramide de l
 
 Voir aussi : [[Coûts cachés]], [[Valeur socio-écologique]].
 
-Résumés : [[2 - Culture du vivant]]
+Dans les compléments de [[1 - Introduction théorie des organisations]] : la pyramide de Maslow (1943) prolonge l'école des relations humaines parmi les théories de la motivation au travail.
+
+Résumés : [[2 - Culture du vivant]], [[1 - Introduction théorie des organisations]]

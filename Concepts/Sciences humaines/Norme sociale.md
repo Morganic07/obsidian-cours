@@ -15,4 +15,6 @@ maj: 2026-11-10
 
 Voir aussi : [[Savoir-vivre]], [[Dispositif de normalisation]].
 
-Résumés : [[2 - De courrier à courriels]] · [[2 - Histoire du design]]
+- [[1 - Introduction théorie des organisations]] : la culture est un « ensemble cohérent formé par des éléments de langage, des normes de comportement, des valeurs, des évidences partagées » (diapositive 23) ; la coordination par standardisation des normes (diapositives 11 et 17).
+
+Résumés : [[2 - De courrier à courriels]] · [[2 - Histoire du design]] · [[1 - Introduction théorie des organisations]]

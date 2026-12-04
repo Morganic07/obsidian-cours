@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [year3]
+tags: [year3, year4]
 aliases: [hégémonie, cultural hegemony]
 sources: ["[[Raw/Year 3/SHS/Cours/text2.pdf|text2.pdf]]"]
 maj: 2026-11-08
@@ -14,4 +14,6 @@ Kröger ([[4 - imaginaires de l'automobile|text2]]) écrit que le Futurama de Ge
 
 Voir aussi : [[Imaginaire]], [[Histoire visuelle]], [[Voiture autonome]].
 
-Résumés : [[4 - imaginaires de l'automobile]]
+[[4 - Enjeux critiques de l'IA et du design]] : la sur-représentation des images occidentales dans [[ImageNet]] renforce « une vision hégémonique de la culture mondiale » ; en intégrant passivement les générateurs d'images, les designers participent à « naturaliser une esthétique hégémonique » ([[Eurocentrisme]]).
+
+Résumés : [[4 - imaginaires de l'automobile]], [[4 - Enjeux critiques de l'IA et du design]]

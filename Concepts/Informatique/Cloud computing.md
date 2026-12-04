@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [year2]
+tags: [year2, year4]
 aliases: [informatique en nuage, IaaS, PaaS, SaaS, Infrastructure as a Service, Platform as a Service, Software as a Service, cloud public, cloud privé, cloud hybride]
 matieres: [Operating System]
 sources: ["[[1 - OS|OS - chp 1]]", "[[Raw/Year 2/Operating System/Cours OS/OS - chp 1.docx|OS - chp 1]]"]
@@ -33,4 +33,6 @@ Le cours définit le cloud comme extension de la virtualisation, avec les exempl
 
 Notion parente : [[Environnement informatique]]. Voir aussi : [[Machine virtuelle]], [[Modèle client-serveur]], [[Système distribué]].
 
-Résumés : [[1 - OS]]
+En histoire du design (Year 4), [[4 - Enjeux critiques de l'IA et du design]] : le *cloud*, « souvent perçu comme un espace immatériel, est en réalité une infrastructure lourde, vorace et émettrice » ; chaque requête à une IA y mobilise des ressources ; le passage d'[[Adobe]] ou de [[Microsoft]] des licences autonomes à l'abonnement (modèle SaaS) enferme les usagers ([[Technoféodalisme]]).
+
+Résumés : [[1 - OS]], [[4 - Enjeux critiques de l'IA et du design]]

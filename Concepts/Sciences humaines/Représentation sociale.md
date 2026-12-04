@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [year3]
+tags: [year3, year4]
 aliases: [représentations sociales, social representation, social representations, représentation collective]
 sources: ["[[Raw/Year 3/SHS/Cours/imaginaire_automobile_futur_smaller.pdf|imaginaire_automobile_futur_smaller.pdf]]"]
 maj: 2026-11-08
@@ -19,4 +19,6 @@ Le cours emploie l'expression sans la définir : l'un des objectifs de [[2 - ima
 
 Voir aussi : [[Imaginaire]], [[Entretien semi-directif]], [[Enquête qualitative et quantitative]], [[Anthropologie]].
 
-Résumés : [[2 - imaginaires du futur]]
+[[1 - Introduction théorie des organisations]] (diapositives 25 et 26) : l'imaginaire partagé d'une organisation est fait de « représentations partagées de l'organisation, son environnement, le métier, la structure du pouvoir », de la vie économique, des besoins de la société et des clients.
+
+Résumés : [[2 - imaginaires du futur]], [[1 - Introduction théorie des organisations]]

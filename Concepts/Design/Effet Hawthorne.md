@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [year3]
+tags: [year3, year4]
 aliases: [Hawthorne effect]
 sources: ["[[Raw/Year 3/Affordance/UX Research - Observation - 2026.pptx|UX Research - Observation - 2026.pptx]]"]
 maj: 2026-11-07
@@ -14,4 +14,6 @@ Nommé dans UX Research - Observation - 2026 ([[Raw/Year 3/Affordance/UX Researc
 
 Voir aussi : [[Observation de terrain]], [[Effet de halo]].
 
-Résumés : [[2 - UX]]
+Dans les compléments de [[1 - Introduction théorie des organisations]] : les enquêtes de Hawthorne (1924-1932), qui ont donné son nom à l'effet, fondent l'[[École des relations humaines|école des relations humaines]].
+
+Résumés : [[2 - UX]], [[1 - Introduction théorie des organisations]]

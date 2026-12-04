@@ -11,3 +11,5 @@ maj: 2026-11-24
 ## Dans le cours
 
 [[7 - Culture du vivant]] : les [[Algue|algues]] pourraient remplacer le plastique.
+
+[[1 - Introduction théorie des organisations]] (diapositive 35) : près de la moitié du fuselage et des ailes du Boeing 787 est en composites de fibre de carbone et de plastique ([[Matériau composite]]).

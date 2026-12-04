@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "7e0acdf756143f84",
+        "id": "00948b3dea906a64",
         "type": "tabs",
         "children": [
           {
-            "id": "d48f3965e275309c",
+            "id": "b34d28aab326ecc3",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -16,8 +16,23 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
+          },
+          {
+            "id": "7b1b3f5a61c9ea13",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/momo/graph-satellites/AVANCEMENT.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AVANCEMENT"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -51,7 +66,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "file:Association",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -183,54 +198,54 @@
       "galaxy-view:Open Galaxy View": false
     }
   },
-  "active": "d48f3965e275309c",
+  "active": "7b1b3f5a61c9ea13",
   "lastOpenFiles": [
+    "Cours/Design/Corps à l'oeuvre/2 - corps à l'oeuvre.md",
+    "CLAUDE.md",
+    "Cours/Design/Histoire du design/3 - these de Simondon.md",
+    "file:/home/momo/obsidian-cours/.claude/regles.md",
+    "file:/home/momo/obsidian-cours/.transcriptions/a51c73e3ab61cc0ba9a0a9469163335248a656ff9f88271d2df8edcb7cdb2707.md",
+    "Cours/Design/Culture du soin/3 - culture du soin.md",
+    "Concepts/Sciences humaines/Philosophie de l'histoire.md",
+    "cours dechgjezh.md",
+    "Raw/Year 4/culture du soin /chp1 - cours de la prof.pdf",
+    "Cours/Design/Culture du soin/1 - culture du soin.md",
+    "Cours/Probabilités et statistiques/Data analysis/1 - Data analysis.md",
+    "Complément hors du cours.md",
+    "Erreurs du cours.md",
+    "Cours/Design/Culture du soin/_index.md",
+    "Cours/Sciences humaines/Culture du vivant/7 - Culture du vivant.md",
+    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.3957a728c453",
+    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.ddd59b28c00c",
+    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.f15d6514abbe",
+    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.eb1d2c42997f",
+    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.e7442aadf1a0",
+    "Cours/Design/Culture du soin/2 - culture du soin.md",
+    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.50c4ab140fe6",
+    "Cours/Design/Culture du soin/images/3 - culture du soin - p9.jpg",
+    "Cours/Design/Culture du soin/images/2 - culture du soin - p15.jpg",
+    "Cours/Design/Culture du soin/images/2 - culture du soin - p14.jpg",
+    "Cours/Design/Culture du soin/images/2 - culture du soin - p13.jpg",
+    "Cours/Design/Culture du soin/images/2 - culture du soin - p7.jpg",
+    "Cours/Design/Culture du soin/images/2 - culture du soin - p6.jpg",
+    "Cours/Design/Culture du soin/images/2 - culture du soin - p5.jpg",
+    "Cours/Design/Culture du soin/images/2 - culture du soin - p4.jpg",
+    "Cours/Design/Culture du soin/images/2 - culture du soin - p3.jpg",
+    "Cours/Design/Culture du soin/images/3 - culture du soin - p14.jpg",
+    "Cours/Design/Culture du soin/images",
+    "Concepts/Sciences humaines/Defuturing.md.tmp.22792.f4ac11184d1d",
+    "Concepts/Design/Soin (care).md.tmp.22792.a84fc1630cbb",
+    "Cours/Sciences humaines/Culture du vivant/4 - Culture du vivant.md",
+    "Cours/Sciences humaines/Culture du vivant/3 - Culture du vivant.md",
+    "Cours/Sciences humaines/Culture du vivant/1 - Culture du vivant.md",
     "file:/home/momo/Code/WORKFLOW.md",
     "Cours/Sciences humaines/Culture du vivant/6 - Culture du vivant.md",
     "Cours/Informatique/Graph theory/5 - colorier graph.md",
     "file:/home/momo/zone-commerciale/PLAN.md",
-    "Raw/Year 4/data mining/chp 2 - association rules.pdf",
     "file:/home/momo/zone-commerciale/AVANCEMENT.md",
     "Cours/Informatique/Graph theory/4 - bellman ford.md",
     "Cours/Informatique/Graph theory/4 - dijkstra.md",
     "Cours/Informatique/Graph theory/4 - oriented graphs.md",
-    "Cours/Informatique/C++/programmesCPP/formation C++.md",
-    "Cours/Informatique/C++/programmesCPP/exo-prof.md",
-    "Cours/Informatique/C++/programmesCPP/compilation séparée (C++).md",
-    "Cours/Informatique/C++/programmesC/td listes chaînées.md",
-    "Cours/Informatique/C++/programmesC/tableaux.md",
-    "Cours/Informatique/C++/programmesC/pointeurs.md",
-    "log.md.tmp.43110.f80fb87885bc",
-    "CLAUDE.md.tmp.43110.19a009ea0812",
-    "Cours/Informatique/C++/_index.md.tmp.43110.1fd95d09d20a",
-    "Cours/Informatique/C++/_index.md.tmp.43110.ce118f4e8619",
-    "Cours/Informatique/C++/_index.md.tmp.43110.9309ab4dfcdb",
-    "Cours/Informatique/C++/programmesCPP/16 - Programmes exo-prof.md",
-    "Cours/Informatique/C++/programmesC/tp7.md",
-    "Cours/Informatique/C++/programmesC/tp6.md",
-    "Cours/Informatique/C++/programmesC/tp5.md",
-    "Cours/Informatique/C++/programmesC/tp4.md",
-    "Cours/Informatique/C++/programmesC/tp3.md",
-    "Cours/Informatique/C++/programmesC/tp2.md",
-    "Cours/Informatique/C++/programmesCPP/17 - Programmes compilation séparée.md",
-    "Cours/Informatique/C++/programmesC/12 - Programmes tableaux.md",
-    "Cours/Informatique/C++/programmesC/11 - Programmes tp7.md",
-    "Cours/Informatique/C++/programmesC/8 - Programmes tp4.md",
-    "Cours/Informatique/C++/4 - Cours complet.md",
-    "Cours/Informatique/C++/_index.md.tmp.43110.89bbc1510438",
-    "Cours/Informatique/C++/programmesCPP",
-    "Cours/Informatique/C++/programmesC",
-    "log.md.tmp.2885.2acf1a62e3dc",
-    "Cours/Design/Histoire du design/images/1 - Histoire du design - p20.jpg",
-    "Cours/Design/Histoire du design/images/2 - Histoire du design - p25.jpg",
-    "Cours/Design/Histoire du design/images/2 - Histoire du design - p22.jpg",
-    "Cours/Design/Histoire du design/images/2 - Histoire du design - p21.jpg",
-    "Cours/Design/Histoire du design/images/2 - Histoire du design - p16.jpg",
-    "Cours/Design/Histoire du design/images/2 - Histoire du design - p5.jpg",
-    "Cours/Design/Histoire du design/images/2 - Histoire du design - p2b.jpg",
-    "Cours/Design/Histoire du design/images/2 - Histoire du design - p2a.jpg",
-    "Cours/Design/Histoire du design/images/1 - Histoire du design - p45.jpg",
-    "Cours/Design/Histoire du design/images/1 - Histoire du design - p12.jpg",
     "Untitled.canvas"
   ]
 }

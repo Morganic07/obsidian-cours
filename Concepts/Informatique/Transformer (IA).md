@@ -2,6 +2,7 @@
 type: concept
 tags:
   - year3
+  - year4
 aliases:
   - architecture transformer
   - transformers 2017
@@ -33,4 +34,6 @@ Nommé dans [[1 - IA|Cours 1 (IA)]] sans définition : famille de l'apprentissag
 
 Notion parente : [[Apprentissage profond]].
 
-Résumés : [[1 - IA|Cours 1 (IA, résumé)]]
+En histoire du design (Year 4), [[4 - Enjeux critiques de l'IA et du design]] (note 2, Vaswani *et al.*, 2017) : architecture « avancée » qui permet de modéliser des séquences complexes et de produire des réponses de plus en plus cohérentes et plausibles, mais dont les choix de conception ne sont jamais neutres.
+
+Résumés : [[1 - IA|Cours 1 (IA, résumé)]], [[4 - Enjeux critiques de l'IA et du design]]

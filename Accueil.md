@@ -2,9 +2,9 @@
 
 Catalogue de toutes les pages du wiki. À lire en premier pour répondre à une question.
 
-État au 2026-11-24 : 2 544 concepts, rangés en cinq domaines dans `Concepts/` ; 189 résumés et 39 matières, rangés dans `Cours/` par domaine (les cinq de `Concepts/`) puis par matière ; aucune synthèse. Chaque page porte un tag `year1` à `year4` selon l'année de ses cours. Une partie des documents de `Raw/` n'a plus de fiche : leurs fiches ont été supprimées le 2026-11-07, et les pages qui les citaient renvoient directement au document de `Raw/`. Les fiches liées lient leur document dans `sources`. [[Bel-air]] n'a plus de document dans `Raw/` : celui-ci est exclu du miroir. Le texte des documents n'est pas cherchable dans Obsidian : seules leurs fiches le sont. Dans les fiches, un passage qui finit par ⓘ est un ajout hors du cours (voir [[Complément hors du cours]]). Les fiches de cours sont enrichies (passages marqués ⓘ). Un passage qui finit par ✎ corrige une erreur du cours (voir [[Erreurs du cours]]).
+État au 2026-12-04 : 2 810 concepts, rangés en cinq domaines dans `Concepts/` ; 192 résumés et 40 matières, rangés dans `Cours/` par domaine (les cinq de `Concepts/`) puis par matière ; aucune synthèse. Chaque page porte un tag `year1` à `year4` selon l'année de ses cours. Une partie des documents de `Raw/` n'a plus de fiche : leurs fiches ont été supprimées le 2026-11-07, et les pages qui les citaient renvoient directement au document de `Raw/`. Les fiches liées lient leur document dans `sources`. [[Bel-air]] n'a plus de document dans `Raw/` : celui-ci est exclu du miroir. Le texte des documents n'est pas cherchable dans Obsidian : seules leurs fiches le sont. Dans les fiches, un passage qui finit par ⓘ est un ajout hors du cours (voir [[Complément hors du cours]]). Les fiches de cours sont enrichies (passages marqués ⓘ). Un passage qui finit par ✎ corrige une erreur du cours (voir [[Erreurs du cours]]).
 
-## Concepts (2544)
+## Concepts (2810)
 
 ### Ajoutés par l'enrichissement du 2026-11-08
 
@@ -2843,7 +2843,289 @@ Catalogue de toutes les pages du wiki. À lire en premier pour répondre à une 
 - [[Zang-fu]] : organes yin et yang de la médecine chinoise (complément)
 - [[Zhuangzi (livre)]] : second grand texte du taoïsme (complément)
 
-## Résumés de sources (189)
+### Ajoutés le 2026-12-04, avec le chapitre 2 de Gestion financière, le chapitre 4 d'Histoire du design et l'introduction à la théorie des organisations
+
+**Gestion financière, chapitre 2 — Informatique**
+- [[Système d'information]] : ensemble organisé de ressources (personnes, procédures, données, logiciels, matériel) qui permet à une organisation de traiter son information (complément)
+
+**Gestion financière, chapitre 2 — Sciences humaines**
+- [[Amortissement (comptabilité)]] : constatation comptable de la perte de valeur d'une immobilisation due à l'usage et au temps (complément)
+- [[Assemblée générale]] : réunion des associés ou actionnaires d'une société, qui approuve les comptes et affecte le résultat (complément)
+- [[Autofinancement]] : financement des investissements d'une entreprise par ses propres ressources ; capacité d'autofinancement (complément)
+- [[Autorité des marchés financiers]] : autorité publique indépendante française qui régule les marchés financiers (complément)
+- [[Charges et produits]] : consommations qui appauvrissent l'entreprise et ressources qui l'enrichissent sur l'exercice (complément)
+- [[Chiffre d'affaires]] : somme des montants des ventes sur la durée d'un exercice comptable
+- [[Code de commerce]] : recueil des lois qui régissent commerçants, sociétés commerciales et obligations comptables (complément)
+- [[Code général des impôts]] : recueil des dispositions de la fiscalité française (IS, TVA…) (complément)
+- [[Commissaire aux comptes]] : professionnel indépendant qui certifie les comptes annuels d'une société (complément)
+- [[Comptabilité analytique]] : comptabilité interne qui calcule les coûts, outil du contrôle de gestion (complément)
+- [[Comptabilité générale]] : système d'information qui mesure la valeur des moyens et des résultats de l'entreprise, en donnant une image fidèle
+- [[Comptabilité nationale]] : technique statistique qui construit une vue globale et équilibrée de l'économie d'un territoire sur une période donnée
+- [[Compte de résultat]] : document de synthèse qui retrace produits, charges et résultat de l'exercice (complément)
+- [[Contrôle de gestion]] : fonction qui pilote la performance par les budgets, les coûts et les tableaux de bord (complément)
+- [[Crédit bancaire]] : somme prêtée par une banque contre remboursement avec intérêts (complément)
+- [[Effet de levier]] : effet de l'endettement sur la rentabilité des capitaux propres (complément)
+- [[Excédent brut d'exploitation]] : ce que l'activité courante dégage avant amortissements, financement et impôt (complément)
+- [[Exercice comptable]] : période, en général de douze mois, au terme de laquelle une entreprise arrête ses comptes (complément)
+- [[Finance de marché]] : financement par émission de titres sur le marché primaire (finance directe)
+- [[Finance intermédiée]] : recours à un financement bancaire (finance indirecte)
+- [[Image fidèle]] : objectif assigné aux comptes annuels : réguliers, sincères, fidèles au patrimoine, à la situation et au résultat (complément)
+- [[Impôt sur les sociétés]] : impôt français sur les bénéfices des sociétés de capitaux, 25 % depuis 2022 (complément)
+- [[Insee]] : Institut national de la statistique et des études économiques, créé en 1946 (complément)
+- [[Investissement (économie)]] : achat de biens durables qui serviront à produire ; FBCF (complément)
+- [[MATIF]] : marché à terme français ouvert en 1986 (complément)
+- [[Partie double]] : chaque opération est enregistrée au débit d'un compte et au crédit d'un autre (complément)
+- [[Plan comptable général]] : texte qui fixe les règles de la comptabilité générale française (complément)
+- [[Résultat d'exploitation]] : ce que l'activité normale rapporte : produits d'exploitation − charges d'exploitation
+- [[Résultat exceptionnel]] : résultat des opérations hors de l'activité courante
+- [[Résultat financier]] : produits financiers − charges financières, hors activité productive
+- [[Résultat net]] : résultat final de l'exercice, bénéfice ou perte
+- [[Soldes intermédiaires de gestion]] : étapes du compte de résultat, de la marge commerciale au résultat net (complément)
+- [[Système européen des comptes]] : cadre commun de comptabilité nationale de l'UE, SEC 2010 (complément)
+- [[Taux d'intérêt]] : prix de l'argent prêté, en pourcentage annuel (complément)
+- [[Taxe sur la valeur ajoutée]] : impôt sur la consommation, créé en France en 1954 (complément)
+- [[Épargne]] : part du revenu qui n'est pas consommée (complément)
+
+**Histoire du design, chapitre 4 — Design**
+- [[Design Justice]] : pour Sasha Costanza-Chock (2020), un design mené avec et par les communautés marginalisées
+- [[Design inclusif]] : conception utilisable par la plus grande diversité de personnes (complément)
+- [[MLUX]] : Machine Learning User Experience, rencontre du design d'expérience et de l'apprentissage automatique (complément)
+- [[Praticien réflexif]] : notion de Donald Schön (1983), la réflexion dans l'action (complément)
+- [[The Design of Everyday Things]] : livre de Don Norman (1988) (complément)
+- [[The Language of New Media]] : livre de Lev Manovich (MIT Press, 2001) (complément)
+
+**Histoire du design, chapitre 4 — Informatique**
+- [[Adobe]] : éditeur américain de logiciels fondé en 1982, inventeur du PostScript et du PDF (complément)
+- [[Amazon (entreprise)]] : entreprise américaine fondée en 1994, commerce électronique et cloud (complément)
+- [[Annotation des données]] : associer à chaque donnée brute la réponse attendue, l'« étiquette » (complément)
+- [[Anthropic]] : entreprise américaine d'intelligence artificielle fondée en 2021 (complément)
+- [[Arm (entreprise)]] : entreprise britannique fondée en 1990, architectures de processeurs économes (complément)
+- [[Canva]] : plateforme australienne de conception graphique en ligne, lancée en 2013 (complément)
+- [[ChatGPT]] : agent conversationnel d'OpenAI, lancé le 30 novembre 2022 (complément)
+- [[Clearview AI]] : entreprise américaine de reconnaissance faciale (complément)
+- [[Cloudflare]] : entreprise américaine de réseau de diffusion de contenu et de sécurité, fondée en 2009 (complément)
+- [[Common Crawl]] : organisation à but non lucratif qui archive le Web depuis 2008 (complément)
+- [[Cryptomonnaie]] : monnaie numérique émise sans banque centrale, grâce à une chaîne de blocs (complément)
+- [[DALL-E]] : modèle de génération d'images à partir de texte d'OpenAI, 2021 (complément)
+- [[DaVinci Resolve]] : logiciel de montage vidéo et d'étalonnage (complément)
+- [[Diffusion en continu]] : lecture d'une vidéo ou d'un son au fur et à mesure de son téléchargement (complément)
+- [[Données massives]] : ensembles de données qui dépassent les outils classiques de traitement (complément)
+- [[Données synthétiques]] : données produites par un programme plutôt que recueillies dans le monde réel (complément)
+- [[Effondrement de modèle]] : dégradation d'un modèle entraîné sur des contenus synthétiques
+- [[Enceinte connectée]] : haut-parleur commandé à la voix par un assistant vocal (complément)
+- [[Filigrane numérique]] : marque incrustée dans un média pour en signaler l'origine (complément)
+- [[GPT-3]] : grand modèle de langage d'OpenAI, mai 2020 (complément)
+- [[Génération augmentée par récupération]] : modèle de langage associé à une recherche de documents (RAG)
+- [[ImageNet]] : base d'images pour la vision par ordinateur, lancée par l'équipe de Li Fei-Fei (complément)
+- [[Interface de programmation]] : fonctions par lesquelles un logiciel offre ses services à d'autres programmes (API) (complément)
+- [[LLaMA]] : famille de modèles de langage de Meta, 2023 (complément)
+- [[Midjourney]] : service de génération d'images à partir de texte (complément)
+- [[Mistral AI]] : entreprise française d'intelligence artificielle fondée en 2023 (complément)
+- [[Modèle prédictif]] : système d'apprentissage automatique qui modélise des régularités pour prédire
+- [[Moissonnage du web]] : extraction automatique de données de pages web (web scraping)
+- [[Notion (logiciel)]] : application de prise de notes et de gestion de projets (complément)
+- [[Nvidia]] : entreprise américaine de semi-conducteurs fondée en 1993, GPU (complément)
+- [[OpenAI]] : entreprise américaine d'intelligence artificielle fondée en 2015 (complément)
+- [[Petit modèle de langage]] : modèles plus frugaux que les grands, exécutables localement
+- [[Plongement lexical]] : représentation de chaque mot par un vecteur (complément)
+- [[Reconnaissance faciale]] : identification d'une personne à partir de l'empreinte numérique de son visage (complément)
+- [[Reconnaissance vocale]] : transcription automatique de la parole en texte (complément)
+- [[Robotique]] : conception de machines qui perçoivent, décident et agissent (complément)
+- [[Réseau antagoniste génératif]] : GAN, modèles génératifs introduits en 2014
+- [[Stability AI]] : entreprise britannique, Stable Diffusion (2022) (complément)
+- [[Traitement automatique du langage naturel]] : traitement automatique des langues humaines (complément)
+- [[Vision par ordinateur]] : faire « comprendre » images et vidéos à un ordinateur (complément)
+- [[WordNet]] : base de données lexicale de l'anglais, Princeton (complément)
+
+**Histoire du design, chapitre 4 — Sciences humaines**
+- [[Anatomy of an AI System]] : carte-essai de Kate Crawford et Vladan Joler (2018) sur l'Amazon Echo (complément)
+- [[Artificial Unintelligence]] : essai de Meredith Broussard (2018) (complément)
+- [[Atlas of AI]] : essai de Kate Crawford (2021) sur les coûts planétaires de l'IA (complément)
+- [[Automatisation cognitive]] : selon François Chollet, ce qu'on appelle « intelligence artificielle »
+- [[Automatisation]] : remplacement d'une intervention humaine par un dispositif technique (complément)
+- [[Axel Springer]] : groupe de presse allemand (complément)
+- [[Biais algorithmique]] : stéréotypes reproduits et amplifiés par les modèles d'apprentissage automatique
+- [[Chaîne d'approvisionnement]] : étapes et acteurs des matières premières au consommateur (complément)
+- [[Classe sociale]] : groupe qui partage une position comparable dans l'organisation économique et sociale (complément)
+- [[Cobalt]] : métal des batteries lithium-ion (complément)
+- [[Colonialisme numérique]] : domination des grandes entreprises du numérique sur le Sud global, comparée à la colonisation (complément)
+- [[Condé Nast]] : groupe de presse magazine américain (complément)
+- [[Demande solvable]] : demande de consommateurs qui ont le besoin et les moyens de payer (complément)
+- [[Division sexuelle du travail]] : répartition sociale et hiérarchisée des tâches selon le sexe (complément)
+- [[Droit d'auteur]] : protection des œuvres de l'esprit originales (complément)
+- [[Empreinte eau]] : volume d'eau douce utilisé pour produire un bien ou un service (complément)
+- [[En attendant les robots]] : essai d'Antonio Casilli sur le travail du clic (Seuil, 2019) (complément)
+- [[Erreur de catégorie]] : notion de Gilbert Ryle (1949) (complément)
+- [[Eurocentrisme]] : l'Europe prise pour centre et norme (complément)
+- [[Excavating AI]] : essai de Kate Crawford et Trevor Paglen (2019) sur les images d'entraînement (complément)
+- [[Externalisation (entreprise)]] : confier une activité à un prestataire extérieur (complément)
+- [[Extractivisme]] : modèle fondé sur l'extraction massive de ressources naturelles (complément)
+- [[Fair use]] : doctrine américaine de l'usage raisonnable d'œuvres protégées
+- [[Fracture numérique]] : inégalités d'accès et d'usage du numérique (complément)
+- [[Féminisme]] : mouvements et théories qui visent l'égalité entre femmes et hommes (complément)
+- [[Gender Shades]] : étude de Joy Buolamwini et Timnit Gebru (2018) sur les biais de la reconnaissance faciale (complément)
+- [[Genre (sciences sociales)]] : différences et hiérarchie entre femmes et hommes en tant que construites socialement (complément)
+- [[Ghost Work]] : livre de Mary L. Gray et Siddharth Suri (2019) sur le micro-travail invisible (complément)
+- [[Intelligence]] : selon François Chollet, l'adaptation à des inconnues à travers une gamme inconnue de tâches
+- [[Intersectionnalité]] : croisement des rapports de domination, notion de Kimberlé Crenshaw (1989) (complément)
+- [[Justice sociale]] : répartition équitable des richesses, droits et chances (complément)
+- [[Les mains, les outils, les armes]] : article de Paola Tabet (1979) (complément)
+- [[Lithium]] : métal des batteries lithium-ion (complément)
+- [[Modération de contenu]] : contrôle des contenus publiés sur une plateforme (complément)
+- [[Métaux critiques]] : métaux indispensables aux technologies clés et à l'approvisionnement fragile (complément)
+- [[News Corp]] : groupe de médias américain (complément)
+- [[Orientation sexuelle]] : attirance affective et sexuelle durable (complément)
+- [[Parasitisme économique]] : faute civile qui consiste à profiter sans contrepartie des efforts d'un autre (complément)
+- [[Phénoménologie]] : philosophie de l'expérience vécue ; centralité du corps dans la création
+- [[Publicité ciblée]] : publicité adressée selon le profil de la personne (complément)
+- [[Race After Technology]] : livre de Ruha Benjamin (2019) (complément)
+- [[Rente (économie)]] : revenu tiré du contrôle d'une ressource rare (complément)
+- [[Réseau électrique]] : lignes et postes qui acheminent l'électricité (complément)
+- [[Souveraineté numérique]] : maîtrise de ses outils, données et infrastructures numériques (complément)
+- [[Subprime Attention Crisis]] : essai de Tim Hwang (2020) sur la publicité en ligne (complément)
+- [[Sud global]] : pays d'Afrique, d'Amérique latine, d'Asie et d'Océanie, en un sens politique (complément)
+- [[Taxonomie]] : système de classement en catégories emboîtées (complément)
+- [[Technocratie]] : décisions prises par des experts techniques (complément)
+- [[Technoféodalisme]] : notion de Yanis Varoufakis (2023) (complément)
+- [[The New York Times]] : quotidien américain fondé en 1851 (complément)
+- [[The Washington Post]] : quotidien américain fondé en 1877 (complément)
+- [[Three Mile Island]] : centrale nucléaire de Pennsylvanie, accident de 1979 (complément)
+- [[Violence symbolique]] : concept de Pierre Bourdieu (complément)
+- [[Weapons of Math Destruction]] : essai de Cathy O'Neil (2016) (complément)
+- [[À bout des flux]] : essai de Fanny Lopez (2022) sur les infrastructures (complément)
+
+**Organisations — Informatique**
+- [[Dépendance au fournisseur]] : impossibilité de changer de fournisseur sans coûts prohibitifs (complément)
+- [[IA agentique]] : systèmes d'IA qui poursuivent un but avec une certaine autonomie (complément)
+- [[Intelligence en essaim]] : comportement collectif intelligent issu d'interactions locales (complément)
+- [[Jardin clos (numérique)]] : environnement numérique fermé dont l'opérateur contrôle l'accès (complément)
+- [[Reconnaissance de formes]] : repérer des régularités et classer un cas (complément)
+- [[Redondance (ingénierie)]] : duplication des composants critiques (complément)
+- [[Simulateur de vol]] : dispositif qui reproduit le comportement d'un avion pour la formation (complément)
+
+**Organisations — Sciences humaines**
+- [[Adhocratie]] : configuration de Mintzberg de la start-up, coordonnée par ajustement mutuel
+- [[Administration publique]] : organismes publics qui mettent en œuvre les politiques (complément)
+- [[Agilité organisationnelle]] : capacité à percevoir les changements et à s'y adapter vite (complément)
+- [[Airbus]] : constructeur aéronautique européen né en 1970 (complément)
+- [[Ajustement mutuel]] : coordination par l'interaction
+- [[Ambidextrie organisationnelle]] : mener de front exploitation et exploration (complément)
+- [[Analyse stratégique des organisations]] : approche de Crozier et Friedberg (1977) (complément)
+- [[Angle d'attaque]] : angle entre l'aile et l'air qui arrive (complément)
+- [[Auto-organisation]] : équipes qui fixent elles-mêmes leur façon de travailler (complément)
+- [[Avion de ligne à réaction]] : avion de passagers propulsé par des moteurs à réaction (complément)
+- [[Boeing 707]] : quadriréacteur de ligne de Boeing, 1958
+- [[Boeing 737]] : biréacteur monocouloir de Boeing, 1965
+- [[Boeing 747]] : premier gros-porteur
+- [[Boeing 777]] : long-courrier biréacteur des années 1990, premier avion conçu par ordinateur
+- [[Boeing 787]] : avion de ligne en matériaux composites des années 2000
+- [[Boeing B-17]] : bombardier « Flying Fortress » de la Seconde Guerre mondiale
+- [[Boeing B-29]] : bombardier « Superfortress » de la Seconde Guerre mondiale
+- [[Boeing]] : constructeur aéronautique américain fondé en 1916, cas d'étude du cours
+- [[Bureaucratie (Weber)]] : type idéal de l'organisation rationnelle selon Weber (complément)
+- [[Bureaucratie mécaniste]] : configuration de Mintzberg des grandes organisations à activité standardisée
+- [[Bureaucratie professionnelle]] : configuration de Mintzberg des organisations de professionnels (hôpital, université)
+- [[Capture réglementaire]] : régulateur qui finit par servir les entreprises contrôlées (complément)
+- [[Centralisation et décentralisation]] : concentration ou répartition du pouvoir de décision (complément)
+- [[Centre opérationnel]] : membres dont le travail est directement lié à la production
+- [[Certification aéronautique]] : attestation de conformité d'un modèle d'avion (complément)
+- [[Cinq parties de l'organisation]] : sommet stratégique, ligne hiérarchique, technostructure, support logistique, centre opérationnel (Mintzberg)
+- [[Compagnie aérienne]] : entreprise de transport aérien (complément)
+- [[Conduite du changement]] : démarches pour faire passer une organisation d'une situation à une autre (complément)
+- [[Configurations structurelles de Mintzberg]] : typologie des organisations selon la partie dominante et le mécanisme de coordination
+- [[Conseil d'administration]] : organe collégial qui administre une société anonyme (complément)
+- [[Crise du Boeing 737 MAX]] : deux accidents (2018, 2019) et immobilisation mondiale de l'avion
+- [[Créativité]] : capacité à produire des idées nouvelles et adaptées ; typologie de Boden (complément)
+- [[Culture (sciences sociales)]] : ensemble cohérent de langage, normes, valeurs et évidences partagées
+- [[Culture de sécurité]] : place donnée à la sécurité dans une organisation (complément)
+- [[Culture organisationnelle]] : prémisses et croyances partagées apprises par le groupe
+- [[Culture professionnelle]] : savoirs, normes et valeurs d'un même métier (complément)
+- [[Différenciation et intégration]] : défi de la structure entre spécialisation et coordination
+- [[Dilemme de l'innovateur]] : thèse de Clayton Christensen (1997) (complément)
+- [[Direction par objectifs]] : méthode de Peter Drucker (1954) (complément)
+- [[Division du travail]] : répartition d'une production en tâches spécialisées (complément)
+- [[Douglas DC-3]] : premier avion de ligne rentable, Douglas Aircraft, 1936
+- [[Duopole]] : marché partagé entre deux entreprises (complément)
+- [[Effet d'agrégation]] : résultat collectif non voulu de la somme des actions individuelles (complément)
+- [[Entreprise libérée]] : entreprise où les salariés décident librement des actions qu'ils jugent bonnes (complément)
+- [[Facteurs humains]] : étude des capacités et limites humaines dans les systèmes (complément)
+- [[Fayolisme]] : doctrine administrative d'Henri Fayol (complément)
+- [[Federal Aviation Administration]] : agence fédérale américaine de l'aviation civile (complément)
+- [[Fonctions de support logistique]] : fonctions de support indirect aux missions de base
+- [[Forces organisationnelles (Mintzberg)]] : force prépondérante de chaque configuration
+- [[Fusion-acquisition]] : regroupement ou prise de contrôle d'entreprises (complément)
+- [[Gestion des connaissances]] : repérer, formaliser et partager les savoirs d'une organisation (complément)
+- [[Gestion des ressources humaines]] : fonction qui gère le personnel (complément)
+- [[Gouvernance d'entreprise]] : règles et organes par lesquels une entreprise est dirigée et contrôlée (complément)
+- [[Gouvernance numérique]] : gouvernance du numérique au service de l'agilité, quatre principes
+- [[Hiérarchie (organisation)]] : chaîne des rapports d'autorité (complément)
+- [[Holacratie]] : autorité distribuée entre cercles et rôles (complément)
+- [[Homo œconomicus]] : individu parfaitement informé et rationnel de la théorie économique (complément)
+- [[Hyperpersonnalisation]] : adaptation de l'offre à chaque client en temps réel (complément)
+- [[Hôpital]] : établissement qui soigne et héberge des malades (complément)
+- [[INSEAD]] : école de commerce internationale fondée en 1957 à Fontainebleau (complément)
+- [[Idéologie (organisation)]] : traditions, valeurs et croyances qui enveloppent l'organisation
+- [[Institution (sociologie)]] : ensemble durable de règles, normes, rôles et valeurs (complément)
+- [[Interculturalité]] : relations entre personnes de cultures différentes (complément)
+- [[Interdépendances organisationnelles]] : interdépendances de mutualisation, séquentielle et réciproque entre tâches
+- [[Lien social]] : relations qui assurent la cohésion d'un groupe (complément)
+- [[Ligne hiérarchique]] : relie le sommet stratégique au centre opérationnel
+- [[MCAS]] : logiciel de pilotage du 737 MAX en cause dans les deux accidents
+- [[Matériau composite]] : matériau associant un renfort et une matrice (complément)
+- [[McDonnell Douglas]] : constructeur aéronautique né en 1967, racheté par Boeing en 1997 (complément)
+- [[Modèle d'affaires]] : comment une entreprise crée, délivre et capte de la valeur (complément)
+- [[Modèle de Schein]] : trois niveaux de la culture organisationnelle selon Edgar H. Schein
+- [[Modèle opérationnel]] : comment l'organisation exécute sa stratégie (complément)
+- [[Modèles de la décision]] : rationalité limitée, modèle organisationnel, modèle politique
+- [[Monastère]] : lieu de vie d'une communauté religieuse sous une règle (complément)
+- [[Mécanismes de coordination]] : façons de coordonner le travail, concept clé de Mintzberg
+- [[Organigramme]] : représentation schématique des liens et relations dans une organisation
+- [[Organisation (gestion)]] : personnes et moyens qui coopèrent de façon structurée vers des buts communs (complément)
+- [[Organisation informelle]] : relations et arrangements hors de la structure officielle (complément)
+- [[Organisation missionnaire]] : configuration de Mintzberg tenue par l'idéologie
+- [[Organisation mécaniste et organique]] : distinction de Burns et Stalker (1961) (complément)
+- [[Organisation podulaire]] : modèle de Dave Gray (2012) (complément)
+- [[Planification (gestion)]] : fixer à l'avance objectifs, actions et moyens (complément)
+- [[Poste aérienne]] : transport du courrier par avion (complément)
+- [[Pouvoir (sociologie)]] : chance de faire triompher sa volonté dans une relation sociale (complément)
+- [[Première Guerre mondiale]] : conflit mondial de 1914 à 1918 (complément)
+- [[Prise de décision fondée sur les données]] : décisions fondées sur l'analyse de données mesurées (complément)
+- [[Professionnalisation]] : processus par lequel une activité devient une profession (complément)
+- [[Rationalité limitée]] : rationalité bornée par le temps, les moyens et les biais du décideur
+- [[Recherche et développement]] : travaux de création systématiques, selon le Manuel de Frascati (complément)
+- [[Redevabilité]] : obligation de rendre compte de ses décisions (complément)
+- [[Rite]] : séquence d'actes répétée et symbolique (complément)
+- [[Routine organisationnelle]] : schéma d'action répétitif et collectif (complément)
+- [[Salariat]] : travail pour un employeur, contre salaire, sous subordination (complément)
+- [[Silo organisationnel]] : service qui fonctionne en vase clos (complément)
+- [[Socialisation]] : apprentissage des normes et valeurs d'un groupe (complément)
+- [[Sommet stratégique]] : partie qui veille à ce que l'organisation remplisse sa mission
+- [[Standardisation des normes]] : coordination par contrôle normatif
+- [[Standardisation des procédés]] : coordination par la procédure
+- [[Standardisation des qualifications]] : coordination par la compétence
+- [[Standardisation des résultats]] : coordination par le budget et les objectifs
+- [[Stratégie d'entreprise]] : choix de long terme d'une entreprise (complément)
+- [[Structure divisionnelle]] : grandes entreprises diversifiées, découpées par domaines
+- [[Structure fonctionnelle]] : découpage de l'entreprise par fonction ou métier (complément)
+- [[Structure matricielle]] : croisement de deux axes de découpage (complément)
+- [[Structure simple]] : configuration de la PME, supervision directe du patron
+- [[Supervision directe]] : coordination par la hiérarchie
+- [[Technostructure]] : fonctions qui agissent sur le travail des autres (normes, planification)
+- [[Théorie de la contingence]] : pas de « one best way » d'organiser (complément)
+- [[Théorie des organisations]] : étude de la structure, du fonctionnement et de l'évolution des organisations (complément)
+- [[Théorie des ressources]] : avantage concurrentiel tiré des ressources propres (complément)
+- [[Turboréacteur]] : moteur à réaction (complément)
+- [[Types de domination]] : domination traditionnelle, charismatique et légale-rationnelle selon Weber (complément)
+- [[Université McGill]] : université anglophone de Montréal, fondée en 1821 (complément)
+- [[Université]] : établissement d'enseignement supérieur et de recherche (complément)
+- [[Valeur actionnariale]] : maximiser la richesse des actionnaires (complément)
+- [[Valeurs (sociologie)]] : idéaux collectifs de ce qui est désirable (complément)
+- [[École classique des organisations]] : premier courant, la meilleure façon rationnelle d'organiser (complément)
+- [[École des relations humaines]] : courant né des enquêtes de Hawthorne (complément)
+- [[Étendue du contrôle]] : nombre de subordonnés directs d'un responsable (complément)
+- [[Étude de cas (méthode)]] : étude en profondeur d'un phénomène dans son contexte (complément)
+
+## Résumés de sources (192)
 
 ### Documents PDF et PPTX (36)
 
@@ -2904,10 +3186,11 @@ Classés par matière. Les erreurs des cours sont corrigées directement dans le
 
 ### Year 4
 
-- **Gestion financière** : [[1 - gestion financière]]
+- **Gestion financière** : [[1 - gestion financière]], [[2 - gestion financière]] (chapitre 2 : finance intermédiée et de marché, trois comptabilités, chiffre d'affaires, valeur ajoutée, résultats)
+- **organisations** : [[1 - Introduction théorie des organisations]] (diaporama PDF : organigrammes, IA agentique, Mintzberg, configurations, culture organisationnelle, cas Boeing 737 MAX)
 - **C／C++** : [[1 - basiques]], [[2 - structures code]], [[3 - pointeurs , tableaux, listes chainées, structures]], [[4 - C++]], [[4 - Prise de note]], [[4 - Cours complet]], [[5 - Compilation séparée]] ; programmes commentés, une fiche par dossier : [[tp2]], [[tp3]], [[tp4]], [[tp5]], [[tp6]], [[tp7]], [[tableaux]], [[pointeurs]], [[td listes chaînées]], [[formation C++]], [[exo-prof]], [[compilation séparée (C++)]]
 - **Culture du vivant** : [[4 - Culture du vivant]], [[5 - Culture du vivant]], [[6 - Culture du vivant]] (cours 3 : naissance et trois sens du design), [[7 - Culture du vivant]] (cours 4 : design avec, pour et pour la régénération du vivant ; biomatériaux, technosolutionnisme, géo-ingénierie, économie régénérative)
-- **histoire du design et interactions** : [[1 - Histoire du design]], [[2 - Histoire du design]], [[2 - De courrier à courriels]], [[2 - Prise de note de courrier à courriel]], [[3 - Histoire du design]] (chapitre 3, PDF : Internet grand public et Internet des enfants), [[3 - these de Simondon]] (extrait scanné de *Du mode d'existence des objets techniques* : majorité et minorité des techniques, encyclopédisme)
+- **histoire du design et interactions** : [[1 - Histoire du design]], [[2 - Histoire du design]], [[2 - De courrier à courriels]], [[2 - Prise de note de courrier à courriel]], [[3 - Histoire du design]] (chapitre 3, PDF : Internet grand public et Internet des enfants), [[3 - these de Simondon]] (extrait scanné de *Du mode d'existence des objets techniques* : majorité et minorité des techniques, encyclopédisme), [[4 - Enjeux critiques de l'IA et du design]] (chapitre 4, chapitre de livre scanné : automatisation cognitive, biais, travail invisible, coûts écologiques, droit d'auteur, créativité et design)
 - **SHS** : [[6 - design libre]]
 - **data mining** : [[1 - intro to data mining]]
 - **graph theory** : [[1 - Undirected graph]], [[2 - tree]], [[0 - Graph - Python]], [[3 - complexité]], [[4 - oriented graphs]], [[5 - colorier graph]] (diaporama PDF du chapitre 5 : coloration, nombre chromatique, Welsh-Powell) ; suppléments : [[2 - tree revisions années précédentes]], [[4 - bellman ford]], [[4 - dijkstra]]
@@ -2952,7 +3235,7 @@ Classés par matière. Les erreurs des cours sont corrigées directement dans le
 - [[2 - Symmetric matrices and quadratic forms]] : théorème spectral, formes quadratiques, SVD
 - [[3 - Invertible matrix theorem]] : les 20 énoncés équivalents
 
-## Matières (39)
+## Matières (40)
 
 Chaque matière a son dossier `Cours/<Domaine>/<Matière>/`, qui contient sa carte `_index` et ses résumés. Les domaines sont ceux de `Concepts/`, dont les dossiers portent le nom du domaine. Une matière suivie sur plusieurs années a une seule carte, avec une section par année.
 
@@ -2962,20 +3245,20 @@ Par domaine :
 - **Probabilités et statistiques** (3) : [[Cours/Probabilités et statistiques/Data analysis/_index|Data analysis]], [[Cours/Probabilités et statistiques/Probability/_index|Probability]], [[Cours/Probabilités et statistiques/Statistics/_index|Statistics]]
 - **Informatique** (9) : [[Cours/Informatique/Algo/_index|Algo]], [[Cours/Informatique/C++/_index|C++]], [[Cours/Informatique/Computer Network/_index|Computer Network]], [[Cours/Informatique/Data base/_index|Data base]], [[Cours/Informatique/Data mining/_index|Data mining]], [[Cours/Informatique/Graph theory/_index|Graph theory]], [[Cours/Informatique/IA/_index|IA]], [[Cours/Informatique/Java/_index|Java]], [[Cours/Informatique/OS/_index|Operating System]]
 - **Design** (13) : [[Cours/Design/Affordance/_index|Affordance]], [[Cours/Design/Corps à l'oeuvre/_index|Corps à l'oeuvre]], [[Cours/Design/Culture du soin/_index|Culture du soin]], [[Cours/Design/Dessein au cube/_index|Dessein au cube]], [[Cours/Design/HDA/_index|HDA]], [[Cours/Design/Histoire du design/_index|Histoire du design]], [[Cours/Design/Peinture/_index|Peinture]], [[Cours/Design/Projet year 1/_index|Projet design (Year 1)]], [[Cours/Design/Projet year 2/_index|Projet design (Year 2)]], [[Cours/Design/Projet year 3/_index|Projet design (Year 3)]], [[Cours/Design/Projet year 4/_index|Projet design (Year 4)]], [[Cours/Design/Sémiotique/_index|Sémiotique]], [[Cours/Design/Projet year 3/_index#Workshop|Workshop]]
-- **Sciences humaines** (6) : [[Cours/Sciences humaines/Communication orale/_index|Communication orale]], [[Cours/Sciences humaines/Culture du vivant/_index|Culture du vivant]], [[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]], [[Cours/Sciences humaines/Management de l'innovation/_index|Management de l'innovation]], [[Cours/Sciences humaines/Philosophie/_index|Philosophie]], [[Cours/Sciences humaines/SHS/_index|SHS]], et [[1 - Savoir rechercher sur Google]] (Séance BU, sans carte)
+- **Sciences humaines** (7) : [[Cours/Sciences humaines/Communication orale/_index|Communication orale]], [[Cours/Sciences humaines/Culture du vivant/_index|Culture du vivant]], [[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]], [[Cours/Sciences humaines/Management de l'innovation/_index|Management de l'innovation]], [[Cours/Sciences humaines/Organisations/_index|Organisations]], [[Cours/Sciences humaines/Philosophie/_index|Philosophie]], [[Cours/Sciences humaines/SHS/_index|SHS]], et [[1 - Savoir rechercher sur Google]] (Séance BU, sans carte)
 
 Par année :
 
 - **Year 1** : [[Cours/Mathématiques/Algèbre linéaire/_index|Algèbre linéaire]], [[Cours/Informatique/Algo/_index|Algo]] (aussi Year 2), [[Cours/Mathématiques/Analyse Maths/_index|Analyse Maths]], [[Cours/Sciences humaines/Communication orale/_index|Communication orale]], [[Cours/Design/Corps à l'oeuvre/_index|Corps à l'oeuvre]] (aussi Year 2), [[Cours/Design/Dessein au cube/_index|Dessein au cube]], [[Cours/Design/HDA/_index|HDA]], [[Cours/Mathématiques/Outil Maths/_index|Outil Maths]], [[Cours/Design/Peinture/_index|Peinture]], [[Cours/Sciences humaines/Philosophie/_index|Philosophie]] (aussi Year 2), [[Cours/Design/Projet year 1/_index|Projet design (Year 1)]]
 - **Year 2** : [[Cours/Informatique/Algo/_index|Algo]], [[Cours/Mathématiques/Analyse/_index|Analyse]], [[Cours/Mathématiques/Analyse dans Rn/_index|Analyse dans Rn]], [[Cours/Mathématiques/Bilinear Algebra/_index|Bilinear Algebra]], [[Cours/Informatique/OS/_index|Operating System]], [[Cours/Probabilités et statistiques/Probability/_index|Probability]], [[Cours/Design/Projet year 2/_index|Projet design (Year 2)]], [[Cours/Sciences humaines/SHS/_index|SHS]] (aussi Year 3 et 4)
 - **Year 3** : [[Cours/Design/Affordance/_index|Affordance]], [[Cours/Informatique/Computer Network/_index|Computer Network]], [[Cours/Sciences humaines/Culture du vivant/_index|Culture du vivant]] (aussi Year 4), [[Cours/Probabilités et statistiques/Data analysis/_index|Data analysis]], [[Cours/Informatique/Data base/_index|Data base]], [[Cours/Informatique/IA/_index|IA]], [[Cours/Informatique/Java/_index|Java]], [[Cours/Design/Projet year 3/_index|Projet design (Year 3)]], [[Cours/Design/Sémiotique/_index|Sémiotique]], [[Cours/Mathématiques/Séries/_index|Séries]], [[Cours/Probabilités et statistiques/Statistics/_index|Statistics]], [[Cours/Design/Projet year 3/_index#Workshop|Workshop]], [[1 - Savoir rechercher sur Google]] (sans carte)
-- **Year 4** : [[Cours/Informatique/C++/_index|C++]], [[Cours/Design/Culture du soin/_index|Culture du soin]], [[Cours/Informatique/Data mining/_index|Data mining]], [[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]], [[Cours/Informatique/Graph theory/_index|Graph theory]], [[Cours/Design/Histoire du design/_index|Histoire du design]], [[Cours/Sciences humaines/Management de l'innovation/_index|Management de l'innovation]], [[Cours/Design/Projet year 4/_index|Projet design (Year 4)]]
+- **Year 4** : [[Cours/Informatique/C++/_index|C++]], [[Cours/Design/Culture du soin/_index|Culture du soin]], [[Cours/Informatique/Data mining/_index|Data mining]], [[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]], [[Cours/Informatique/Graph theory/_index|Graph theory]], [[Cours/Design/Histoire du design/_index|Histoire du design]], [[Cours/Sciences humaines/Management de l'innovation/_index|Management de l'innovation]], [[Cours/Sciences humaines/Organisations/_index|Organisations]], [[Cours/Design/Projet year 4/_index|Projet design (Year 4)]]
 
 Matières connues par leurs seuls documents PDF ou PPTX : [[Cours/Design/Affordance/_index|Affordance]], [[Cours/Design/Projet year 3/_index|Projet design (Year 3)]], [[Cours/Design/Sémiotique/_index|Sémiotique]], [[Cours/Design/Culture du soin/_index|Culture du soin]], et la partie Year 2 de [[Cours/Sciences humaines/SHS/_index|SHS]].
 
 ## Sources disponibles
 
-Documents du miroir de Drive dans `Raw/` (304 : 151 docx, 69 pdf, 6 pptx et 78 fichiers de programme, `.c`, `.cpp`, `.h` et Makefile), par dossier de Drive, au 2026-11-24. Les documents retirés du miroir sont listés dans `.outils/exclusions.local`.
+Documents du miroir de Drive dans `Raw/` (308 : 153 docx, 71 pdf, 6 pptx et 78 fichiers de programme, `.c`, `.cpp`, `.h` et Makefile), par dossier de Drive, au 2026-12-04. Les documents retirés du miroir sont listés dans `.outils/exclusions.local`.
 
 ### Year 1
 
@@ -2991,4 +3274,4 @@ Affordance (2 pptx), Computer Network (7 docx, 1 pdf), Culture du vivant (3 docx
 
 ### Year 4
 
-C／C++ (3 docx, 4 pdf, 78 programmes : 56 `.c`, 19 `.cpp`, 2 `.h`, 1 Makefile), culture du soin (3 pdf), Culture du vivant (4 docx), data mining (1 docx, 2 pdf), Gestion Financière (1 docx), graph theory (5 docx, 5 pdf, dont 3 dans `Suppléments de cours (tree, algo...)`), histoire du design et interactions (1 docx, 5 pdf), management de l'innovationb (2 docx, 1 pdf), projet court (1 docx), SHS (2 docx)
+C／C++ (3 docx, 4 pdf, 78 programmes : 56 `.c`, 19 `.cpp`, 2 `.h`, 1 Makefile), culture du soin (3 pdf), Culture du vivant (5 docx), data mining (1 docx, 2 pdf), Gestion Financière (2 docx), graph theory (5 docx, 5 pdf, dont 3 dans `Suppléments de cours (tree, algo...)`), histoire du design et interactions (1 docx, 6 pdf), management de l'innovationb (2 docx, 1 pdf), organisations (1 pdf), projet court (1 docx), SHS (2 docx)

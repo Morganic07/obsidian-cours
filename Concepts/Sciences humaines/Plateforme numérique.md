@@ -14,4 +14,6 @@ maj: 2026-11-24
 
 Voir aussi : [[Économie de l'attention]], [[Capitalisme de surveillance]], [[Économie des données]].
 
-Résumés : [[3 - Histoire du design]]
+[[4 - Enjeux critiques de l'IA et du design]] : les GAFAM ([[Google]], [[Apple]], [[Facebook]], [[Amazon (entreprise)|Amazon]], [[Microsoft]]) sont dominés par des hommes issus de quelques pays ; avec [[OpenAI]] ou [[Stability AI]], ils contrôlent modèles, données et interfaces et poursuivent leur expansion énergétique « sans régulation claire ni débat public » ([[Technoféodalisme]]).
+
+Résumés : [[3 - Histoire du design]], [[4 - Enjeux critiques de l'IA et du design]]

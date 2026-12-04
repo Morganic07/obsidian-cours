@@ -14,4 +14,6 @@ Dans les compléments de [[5 - Culture du vivant]] : le [[Design industriel|desi
 
 Voir aussi : [[Deutscher Werkbund]], [[Arts and Crafts]], [[Société de consommation]].
 
-Résumés : [[5 - Culture du vivant]]
+[[1 - Introduction théorie des organisations]] (diapositive 18) : la bureaucratie mécaniste est « particulièrement adaptée pour la production de masse ».
+
+Résumés : [[5 - Culture du vivant]], [[1 - Introduction théorie des organisations]]

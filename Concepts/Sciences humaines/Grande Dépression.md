@@ -14,4 +14,6 @@ Contexte apporté en complément dans [[5 - Culture du vivant]] : Bernard London
 
 Voir aussi : [[Société de consommation]], [[Capitalisme]].
 
-Résumés : [[5 - Culture du vivant]]
+[[1 - Introduction théorie des organisations]] (diapositive 32) : la Grande Dépression frappe l'aviation dans les années 1930 et retarde le premier avion commercial rentable.
+
+Résumés : [[5 - Culture du vivant]], [[1 - Introduction théorie des organisations]]
