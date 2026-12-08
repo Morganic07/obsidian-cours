@@ -2,9 +2,9 @@
 
 Catalogue de toutes les pages du wiki. À lire en premier pour répondre à une question.
 
-État au 2026-12-04 : 2 810 concepts, rangés en cinq domaines dans `Concepts/` ; 192 résumés et 40 matières, rangés dans `Cours/` par domaine (les cinq de `Concepts/`) puis par matière ; aucune synthèse. Chaque page porte un tag `year1` à `year4` selon l'année de ses cours. Une partie des documents de `Raw/` n'a plus de fiche : leurs fiches ont été supprimées le 2026-11-07, et les pages qui les citaient renvoient directement au document de `Raw/`. Les fiches liées lient leur document dans `sources`. [[Bel-air]] n'a plus de document dans `Raw/` : celui-ci est exclu du miroir. Le texte des documents n'est pas cherchable dans Obsidian : seules leurs fiches le sont. Dans les fiches, un passage qui finit par ⓘ est un ajout hors du cours (voir [[Complément hors du cours]]). Les fiches de cours sont enrichies (passages marqués ⓘ). Un passage qui finit par ✎ corrige une erreur du cours (voir [[Erreurs du cours]]).
+État au 2026-12-08 : 2 879 concepts, rangés en cinq domaines dans `Concepts/` ; 193 résumés et 41 matières, rangés dans `Cours/` par domaine (les cinq de `Concepts/`) puis par matière ; aucune synthèse. Chaque page porte un tag `year1` à `year4` selon l'année de ses cours. Une partie des documents de `Raw/` n'a plus de fiche : leurs fiches ont été supprimées le 2026-11-07, et les pages qui les citaient renvoient directement au document de `Raw/`. Les fiches liées lient leur document dans `sources`. [[Bel-air]] n'a plus de document dans `Raw/` : celui-ci est exclu du miroir. Le texte des documents n'est pas cherchable dans Obsidian : seules leurs fiches le sont. Dans les fiches, un passage qui finit par ⓘ est un ajout hors du cours (voir [[Complément hors du cours]]). Les fiches de cours sont enrichies (passages marqués ⓘ). Un passage qui finit par ✎ corrige une erreur du cours (voir [[Erreurs du cours]]).
 
-## Concepts (2810)
+## Concepts (2879)
 
 ### Ajoutés par l'enrichissement du 2026-11-08
 
@@ -3125,7 +3125,70 @@ Catalogue de toutes les pages du wiki. À lire en premier pour répondre à une 
 - [[Étendue du contrôle]] : nombre de subordonnés directs d'un responsable (complément)
 - [[Étude de cas (méthode)]] : étude en profondeur d'un phénomène dans son contexte (complément)
 
-## Résumés de sources (192)
+### Ajoutés le 2026-12-08, avec le chapitre 1 de Culture de la complexité
+
+**Culture de la complexité — Sciences humaines**
+- [[Bêtise]] : s'aliéner à sa propre réflexion, refuser de penser en gardant des croyances qu'on sait fausses
+- [[Pensée]] : croire en s'appuyant sur des justifications ; dispositif tourné vers les autres
+- [[Véracité]] : sincérité et exactitude, les deux vertus de Bernard Williams
+- [[Montage dogmatique]] : manières instituées de penser l'humain (Supiot)
+- [[Personne (droit)]] : corps, statut juridique et dignité, instituée par le droit
+- [[Dignité humaine]] : valeur inconditionnelle de tout être humain (complément)
+- [[Droit]] : règles de la vie en société garanties par la puissance publique (complément)
+- [[Individu]] : unité empirique et indivisible, indépendance, autonomie
+- [[Individualisme]] : l'individu autonome comme valeur suprême (complément)
+- [[Holisme]] : le tout prime sur les parties ; sociétés où le groupe prime (complément)
+- [[Sujet (philosophie)]] : subjectivité, dimension pensante
+- [[Cogito]] : « Je pense, donc je suis » (complément)
+- [[Doute méthodique]] : douter de tout pour trouver une certitude (complément)
+- [[Philosophie médiévale]] : raison et foi du Ve au XVe siècle ; l'unité de l'intellect (complément)
+- [[Fragment sur les machines]] : le *general intellect* passe dans les machines (Marx, complément)
+- [[Cerveau]] : organe central du système nerveux (complément)
+- [[Amygdale]] : noyaux qui déclenchent la peur (complément)
+- [[Perception]] : organiser et interpréter les informations des sens (complément)
+- [[Instinct]] : comportement inné propre à une espèce (complément)
+- [[Stimulus]] : événement qui provoque une réaction (complément)
+- [[Valence émotionnelle]] : caractère agréable ou désagréable d'un stimulus (complément)
+- [[Peur]] : émotion de base devant un danger (complément)
+- [[Réaction de combat-fuite]] : combattre, fuir ou se figer face à une menace (complément)
+- [[Neurosciences]] : étude du système nerveux (complément)
+- [[Psychologie évolutionniste]] : capacités mentales comme adaptations (complément)
+- [[Théorie de l'esprit]] : attribuer des états mentaux à autrui (complément)
+- [[Attention conjointe]] : regarder le même objet qu'autrui en le sachant ; révolution des 9 mois
+- [[Intentionnalité]] : propriété des états mentaux d'être dirigés vers quelque chose (complément)
+- [[Apprentissage social]] : imiter et reproduire les autres
+- [[Culture cumulative]] : effet cliquet de Tomasello (complément)
+- [[Obstacle épistémologique]] : ce qui, dans l'esprit, freine la connaissance (Bachelard, complément)
+- [[Théorie argumentative du raisonnement]] : la raison sert à convaincre et à évaluer les arguments
+- [[Raison]] : faculté de penser de façon organisée (complément)
+- [[Épistémologie]] : étude de la connaissance en général
+- [[Épistémologie sociale]] : dimension collective de la connaissance (complément)
+- [[Connaissance]] : croyance vraie et justifiée
+- [[Croyance]] : état mental qui tient pour vrai
+- [[Attitude propositionnelle]] : état mental à l'égard d'une proposition
+- [[Vérité-correspondance]] : la vérité comme correspondance au réel
+- [[Justification (épistémologie)]] : les bonnes raisons de croire
+- [[Croyance vraie et justifiée]] : définition classique de la connaissance
+- [[Problème de Gettier]] : contre-exemples à la croyance vraie et justifiée
+- [[Trilemme d'Agrippa]] : dogmatisme, régression à l'infini ou cercle
+- [[Scepticisme]] : doute sur la possibilité d'une connaissance certaine (complément)
+- [[Dogmatisme]] : affirmer sans examen (complément)
+- [[Régression à l'infini]] : suite sans fin de justifications (complément)
+- [[Raisonnement circulaire]] : la preuve présuppose sa conclusion (complément)
+- [[Fondationnalisme]] : des croyances de base qui se justifient d'elles-mêmes (complément)
+- [[Système philosophique]] : thèses découlant de principes premiers (Vuillemin, complément)
+- [[Empirisme]] : toute connaissance vient de l'expérience (complément)
+- [[Relativisme]] : la vérité dépend d'un point de vue (complément)
+- [[Théétète]] : dialogue de Platon sur la science (complément)
+- [[Psychanalyse]] : théorie de l'inconscient fondée par Freud (complément)
+- [[Autoritarisme]] : pouvoir concentré et soustrait au contrôle (complément)
+- [[Démocratie]] : pouvoir du peuple (complément)
+- Œuvres : [[Homo juridicus]], [[Essais sur l'individualisme]], [[Archéologie du sujet]], [[Le Sens du mouvement]], [[L'Impossible Démocratie]], [[Pourquoi avons-nous peur]], [[Aux origines de la cognition humaine]], [[L'Énigme de la raison]], [[La Peur de la liberté]], [[Va savoir !]], [[La Connaissance humaine]], [[Vérité et véracité]], [[La Formation de l'esprit scientifique]]
+
+**Culture de la complexité — Mathématiques**
+- [[Axiome]] : proposition admise sans démonstration (complément)
+
+## Résumés de sources (193)
 
 ### Documents PDF et PPTX (36)
 
@@ -3187,6 +3250,7 @@ Classés par matière. Les erreurs des cours sont corrigées directement dans le
 ### Year 4
 
 - **Gestion financière** : [[1 - gestion financière]], [[2 - gestion financière]] (chapitre 2 : finance intermédiée et de marché, trois comptabilités, chiffre d'affaires, valeur ajoutée, résultats)
+- **culture complexité** : [[1 - Culture de la complexité]] (chapitre 1 : bêtise, personne, individu et sujet, mécanismes de la pensée, attention conjointe, épistémologie, trilemme d'Agrippa)
 - **organisations** : [[1 - Introduction théorie des organisations]] (diaporama PDF : organigrammes, IA agentique, Mintzberg, configurations, culture organisationnelle, cas Boeing 737 MAX)
 - **C／C++** : [[1 - basiques]], [[2 - structures code]], [[3 - pointeurs , tableaux, listes chainées, structures]], [[4 - C++]], [[4 - Prise de note]], [[4 - Cours complet]], [[5 - Compilation séparée]] ; programmes commentés, une fiche par dossier : [[tp2]], [[tp3]], [[tp4]], [[tp5]], [[tp6]], [[tp7]], [[tableaux]], [[pointeurs]], [[td listes chaînées]], [[formation C++]], [[exo-prof]], [[compilation séparée (C++)]]
 - **Culture du vivant** : [[4 - Culture du vivant]], [[5 - Culture du vivant]], [[6 - Culture du vivant]] (cours 3 : naissance et trois sens du design), [[7 - Culture du vivant]] (cours 4 : design avec, pour et pour la régénération du vivant ; biomatériaux, technosolutionnisme, géo-ingénierie, économie régénérative)
@@ -3235,7 +3299,7 @@ Classés par matière. Les erreurs des cours sont corrigées directement dans le
 - [[2 - Symmetric matrices and quadratic forms]] : théorème spectral, formes quadratiques, SVD
 - [[3 - Invertible matrix theorem]] : les 20 énoncés équivalents
 
-## Matières (40)
+## Matières (41)
 
 Chaque matière a son dossier `Cours/<Domaine>/<Matière>/`, qui contient sa carte `_index` et ses résumés. Les domaines sont ceux de `Concepts/`, dont les dossiers portent le nom du domaine. Une matière suivie sur plusieurs années a une seule carte, avec une section par année.
 
@@ -3245,20 +3309,20 @@ Par domaine :
 - **Probabilités et statistiques** (3) : [[Cours/Probabilités et statistiques/Data analysis/_index|Data analysis]], [[Cours/Probabilités et statistiques/Probability/_index|Probability]], [[Cours/Probabilités et statistiques/Statistics/_index|Statistics]]
 - **Informatique** (9) : [[Cours/Informatique/Algo/_index|Algo]], [[Cours/Informatique/C++/_index|C++]], [[Cours/Informatique/Computer Network/_index|Computer Network]], [[Cours/Informatique/Data base/_index|Data base]], [[Cours/Informatique/Data mining/_index|Data mining]], [[Cours/Informatique/Graph theory/_index|Graph theory]], [[Cours/Informatique/IA/_index|IA]], [[Cours/Informatique/Java/_index|Java]], [[Cours/Informatique/OS/_index|Operating System]]
 - **Design** (13) : [[Cours/Design/Affordance/_index|Affordance]], [[Cours/Design/Corps à l'oeuvre/_index|Corps à l'oeuvre]], [[Cours/Design/Culture du soin/_index|Culture du soin]], [[Cours/Design/Dessein au cube/_index|Dessein au cube]], [[Cours/Design/HDA/_index|HDA]], [[Cours/Design/Histoire du design/_index|Histoire du design]], [[Cours/Design/Peinture/_index|Peinture]], [[Cours/Design/Projet year 1/_index|Projet design (Year 1)]], [[Cours/Design/Projet year 2/_index|Projet design (Year 2)]], [[Cours/Design/Projet year 3/_index|Projet design (Year 3)]], [[Cours/Design/Projet year 4/_index|Projet design (Year 4)]], [[Cours/Design/Sémiotique/_index|Sémiotique]], [[Cours/Design/Projet year 3/_index#Workshop|Workshop]]
-- **Sciences humaines** (7) : [[Cours/Sciences humaines/Communication orale/_index|Communication orale]], [[Cours/Sciences humaines/Culture du vivant/_index|Culture du vivant]], [[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]], [[Cours/Sciences humaines/Management de l'innovation/_index|Management de l'innovation]], [[Cours/Sciences humaines/Organisations/_index|Organisations]], [[Cours/Sciences humaines/Philosophie/_index|Philosophie]], [[Cours/Sciences humaines/SHS/_index|SHS]], et [[1 - Savoir rechercher sur Google]] (Séance BU, sans carte)
+- **Sciences humaines** (8) : [[Cours/Sciences humaines/Communication orale/_index|Communication orale]], [[Cours/Sciences humaines/Culture de la complexité/_index|Culture de la complexité]], [[Cours/Sciences humaines/Culture du vivant/_index|Culture du vivant]], [[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]], [[Cours/Sciences humaines/Management de l'innovation/_index|Management de l'innovation]], [[Cours/Sciences humaines/Organisations/_index|Organisations]], [[Cours/Sciences humaines/Philosophie/_index|Philosophie]], [[Cours/Sciences humaines/SHS/_index|SHS]], et [[1 - Savoir rechercher sur Google]] (Séance BU, sans carte)
 
 Par année :
 
 - **Year 1** : [[Cours/Mathématiques/Algèbre linéaire/_index|Algèbre linéaire]], [[Cours/Informatique/Algo/_index|Algo]] (aussi Year 2), [[Cours/Mathématiques/Analyse Maths/_index|Analyse Maths]], [[Cours/Sciences humaines/Communication orale/_index|Communication orale]], [[Cours/Design/Corps à l'oeuvre/_index|Corps à l'oeuvre]] (aussi Year 2), [[Cours/Design/Dessein au cube/_index|Dessein au cube]], [[Cours/Design/HDA/_index|HDA]], [[Cours/Mathématiques/Outil Maths/_index|Outil Maths]], [[Cours/Design/Peinture/_index|Peinture]], [[Cours/Sciences humaines/Philosophie/_index|Philosophie]] (aussi Year 2), [[Cours/Design/Projet year 1/_index|Projet design (Year 1)]]
 - **Year 2** : [[Cours/Informatique/Algo/_index|Algo]], [[Cours/Mathématiques/Analyse/_index|Analyse]], [[Cours/Mathématiques/Analyse dans Rn/_index|Analyse dans Rn]], [[Cours/Mathématiques/Bilinear Algebra/_index|Bilinear Algebra]], [[Cours/Informatique/OS/_index|Operating System]], [[Cours/Probabilités et statistiques/Probability/_index|Probability]], [[Cours/Design/Projet year 2/_index|Projet design (Year 2)]], [[Cours/Sciences humaines/SHS/_index|SHS]] (aussi Year 3 et 4)
 - **Year 3** : [[Cours/Design/Affordance/_index|Affordance]], [[Cours/Informatique/Computer Network/_index|Computer Network]], [[Cours/Sciences humaines/Culture du vivant/_index|Culture du vivant]] (aussi Year 4), [[Cours/Probabilités et statistiques/Data analysis/_index|Data analysis]], [[Cours/Informatique/Data base/_index|Data base]], [[Cours/Informatique/IA/_index|IA]], [[Cours/Informatique/Java/_index|Java]], [[Cours/Design/Projet year 3/_index|Projet design (Year 3)]], [[Cours/Design/Sémiotique/_index|Sémiotique]], [[Cours/Mathématiques/Séries/_index|Séries]], [[Cours/Probabilités et statistiques/Statistics/_index|Statistics]], [[Cours/Design/Projet year 3/_index#Workshop|Workshop]], [[1 - Savoir rechercher sur Google]] (sans carte)
-- **Year 4** : [[Cours/Informatique/C++/_index|C++]], [[Cours/Design/Culture du soin/_index|Culture du soin]], [[Cours/Informatique/Data mining/_index|Data mining]], [[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]], [[Cours/Informatique/Graph theory/_index|Graph theory]], [[Cours/Design/Histoire du design/_index|Histoire du design]], [[Cours/Sciences humaines/Management de l'innovation/_index|Management de l'innovation]], [[Cours/Sciences humaines/Organisations/_index|Organisations]], [[Cours/Design/Projet year 4/_index|Projet design (Year 4)]]
+- **Year 4** : [[Cours/Informatique/C++/_index|C++]], [[Cours/Sciences humaines/Culture de la complexité/_index|Culture de la complexité]], [[Cours/Design/Culture du soin/_index|Culture du soin]], [[Cours/Informatique/Data mining/_index|Data mining]], [[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]], [[Cours/Informatique/Graph theory/_index|Graph theory]], [[Cours/Design/Histoire du design/_index|Histoire du design]], [[Cours/Sciences humaines/Management de l'innovation/_index|Management de l'innovation]], [[Cours/Sciences humaines/Organisations/_index|Organisations]], [[Cours/Design/Projet year 4/_index|Projet design (Year 4)]]
 
 Matières connues par leurs seuls documents PDF ou PPTX : [[Cours/Design/Affordance/_index|Affordance]], [[Cours/Design/Projet year 3/_index|Projet design (Year 3)]], [[Cours/Design/Sémiotique/_index|Sémiotique]], [[Cours/Design/Culture du soin/_index|Culture du soin]], et la partie Year 2 de [[Cours/Sciences humaines/SHS/_index|SHS]].
 
 ## Sources disponibles
 
-Documents du miroir de Drive dans `Raw/` (308 : 153 docx, 71 pdf, 6 pptx et 78 fichiers de programme, `.c`, `.cpp`, `.h` et Makefile), par dossier de Drive, au 2026-12-04. Les documents retirés du miroir sont listés dans `.outils/exclusions.local`.
+Documents du miroir de Drive dans `Raw/` (309 : 154 docx, 71 pdf, 6 pptx et 78 fichiers de programme, `.c`, `.cpp`, `.h` et Makefile), par dossier de Drive, au 2026-12-08. Les documents retirés du miroir sont listés dans `.outils/exclusions.local`.
 
 ### Year 1
 
@@ -3274,4 +3338,4 @@ Affordance (2 pptx), Computer Network (7 docx, 1 pdf), Culture du vivant (3 docx
 
 ### Year 4
 
-C／C++ (3 docx, 4 pdf, 78 programmes : 56 `.c`, 19 `.cpp`, 2 `.h`, 1 Makefile), culture du soin (3 pdf), Culture du vivant (5 docx), data mining (1 docx, 2 pdf), Gestion Financière (2 docx), graph theory (5 docx, 5 pdf, dont 3 dans `Suppléments de cours (tree, algo...)`), histoire du design et interactions (1 docx, 6 pdf), management de l'innovationb (2 docx, 1 pdf), organisations (1 pdf), projet court (1 docx), SHS (2 docx)
+C／C++ (3 docx, 4 pdf, 78 programmes : 56 `.c`, 19 `.cpp`, 2 `.h`, 1 Makefile), culture complexité (1 docx), culture du soin (3 pdf), Culture du vivant (5 docx), data mining (1 docx, 2 pdf), Gestion Financière (2 docx), graph theory (5 docx, 5 pdf, dont 3 dans `Suppléments de cours (tree, algo...)`), histoire du design et interactions (1 docx, 6 pdf), management de l'innovationb (2 docx, 1 pdf), organisations (1 pdf), projet court (1 docx), SHS (2 docx)

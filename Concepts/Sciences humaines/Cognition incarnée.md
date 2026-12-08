@@ -3,7 +3,7 @@ type: concept
 tags: [year2, year4]
 aliases: [embodied cognition, embodiment]
 sources: ["[[Raw/Year 2/Corps à l'oeuvre/Dernier cours.docx|Dernier cours (Corps à l'oeuvre)]]"]
-maj: 2026-11-08
+maj: 2026-12-08
 ---
 
 **Définition (complément, hors du cours)** : la cognition incarnée (*embodied cognition*) est un courant des sciences cognitives selon lequel la pensée dépend du corps, de ses perceptions et de ses actions, et non d'un esprit séparé qui traiterait des symboles abstraits. Il s'oppose au dualisme de Descartes, qui sépare l'âme pensante du corps étendu (voir [[Cartésianisme]]).
@@ -20,4 +20,6 @@ Voir aussi : [[Posture et sentiment]], [[Émotion et sentiment]], [[Cartésianis
 
 En histoire du design (Year 4), [[4 - Enjeux critiques de l'IA et du design]] : la [[Phénoménologie|phénoménologie du design]] (Aşut et Erdem, 2024) insiste sur l'*embodiment*, la création comme interaction entre un corps vivant, des matériaux et un monde interprété ; l'IA, « sans corps ni vécu », ne peut atteindre cette intelligence incarnée.
 
-Résumés : [[2 - corps à l'oeuvre]], [[4 - Enjeux critiques de l'IA et du design]]
+En Culture de la complexité (Year 4), [[1 - Culture de la complexité]] : approche biologique de la [[Pensée|pensée]], qui « s'enracine dans notre corps » ; lien indissociable entre [[Perception|perception]] et action, le cerveau simulant le mouvement pour agir (Alain Berthoz, *[[Le Sens du mouvement]]*). Le cours ne nomme pas le courant.
+
+Résumés : [[2 - corps à l'oeuvre]], [[4 - Enjeux critiques de l'IA et du design]], [[1 - Culture de la complexité]]

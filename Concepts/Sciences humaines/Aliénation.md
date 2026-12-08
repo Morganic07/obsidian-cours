@@ -2,17 +2,19 @@
 type: concept
 tags:
   - year2
+  - year4
 aliases:
   - aliénation technologique
   - division du travail
 matieres:
   - Philosophie
+  - culture complexité
 sources:
   - "[[3 - philo|philo 1]]"
   - "[[4 - philo|philo 2]]"
   - "[[7 - philo|philo 5]]"
   - "[[Raw/Year 2/Philosophie/philo 1 .docx|philo 1]]"
-maj: 2026-11-08
+maj: 2026-12-08
 ---
 
 **Définition (complément, hors du cours)** : du latin *alienus*, « qui appartient à un autre » ; aliéner, c'est rendre étranger, céder à un autre ce qui nous appartient. Être aliéné, c'est être dépossédé de soi, de son activité ou de ce qu'on produit, au profit d'une puissance extérieure qui nous domine.
@@ -38,4 +40,6 @@ Voir aussi : [[Homo faber]], [[Technicité]], [[Capitalisme]].
 
 [[3 - these de Simondon]] : au XXe siècle, « c'est l'isolement qui l'asservit, et le manque d'homogénéité de l'information qui l'aliène » ; « tout encyclopédisme est un humanisme » ; « la technologie réduit l'aliénation ».
 
-Résumés : [[3 - philo]], [[4 - philo]], [[7 - philo]], [[3 - these de Simondon]]
+[[1 - Culture de la complexité]] : la [[Bêtise|bêtise]] consiste à « s'aliéner à soi-même » et à sa propre réflexion, c'est-à-dire à s'éloigner de la [[Pensée|pensée]] ; la bibliographie y voit une « aliénation volontaire » (Fromm, *[[La Peur de la liberté]]*).
+
+Résumés : [[3 - philo]], [[4 - philo]], [[7 - philo]], [[3 - these de Simondon]], [[1 - Culture de la complexité]]

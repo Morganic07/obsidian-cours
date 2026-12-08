@@ -1,22 +1,58 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "path:Cours/",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": false,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "path:\"Cours/Probabilités et statistiques\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "path:\"Cours/Informatique\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
+    },
+    {
+      "query": "path:\"Cours/Sciences humaines\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 847161
+      }
+    },
+    {
+      "query": "path:\"Cours/Mathématiques\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 4279526
+      }
+    },
+    {
+      "query": "path:\"Cours/Design\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 15282094
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
+  "centerStrength": 0.226040511941953,
+  "repelStrength": 10.4619970193741,
   "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.026990383665975795,
+  "linkDistance": 184,
+  "scale": 0.09939071404449171,
   "close": false
 }

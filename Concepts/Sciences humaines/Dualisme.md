@@ -9,7 +9,7 @@ aliases:
   - dualism
 sources:
   - "[[Raw/Year 2/Philosophie/philo 5 .docx|philo 5]]"
-maj: 2026-11-10
+maj: 2026-12-08
 ---
 
 **Définition (complément, hors du cours)** : le dualisme est une doctrine qui admet deux principes ou deux substances irréductibles l'un à l'autre. En philosophie de l'esprit, c'est la thèse selon laquelle l'âme (ou l'esprit) et le corps sont deux réalités de nature différente.
@@ -36,6 +36,8 @@ Il apparaît aussi dans [[5 - Culture du vivant]] : le [[Perspectivisme|perspect
 
 Il apparaît aussi dans [[2 - culture du soin]] : la « culture de la dualité » de Socrate et Platon oppose l'apparence sensible à la vérité, et l'âme, « ce qui se sert du corps », au corps ([[Monde sensible et monde intelligible]], [[Âme]]).
 
+Il apparaît enfin dans les compléments de [[1 - Culture de la complexité]] : Descartes tire du [[Cogito|cogito]] la séparation de l'âme pensante et du corps étendu.
+
 Voir aussi : [[Animal-machine]], [[Cartésianisme]], [[Organisme et machine]], [[Vitalisme]], [[Naturalisme (Descola)]].
 
-Résumés : [[7 - philo]], [[5 - Culture du vivant]], [[2 - culture du soin]]
+Résumés : [[7 - philo]], [[5 - Culture du vivant]], [[2 - culture du soin]], [[1 - Culture de la complexité]]

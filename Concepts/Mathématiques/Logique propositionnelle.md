@@ -1,10 +1,10 @@
 ---
 type: concept
-tags: [year1]
+tags: [year1, year4]
 aliases: [table de vérité, tables de vérité, connecteurs logiques]
-matieres: [Outil Maths]
+matieres: [Outil Maths, culture complexité]
 sources: ["[[1 - logique|Chapitre 1 logique]]", "[[2 - ensembles|Chapitre 2 ensembles]]", "[[Raw/Year 1/Outil Maths/Exos/Exo_Chapitre1_Logique.pdf|Exo_Chapitre1_Logique.pdf]]", "[[Raw/Year 1/Contrôles.pdf|Contrôles.pdf]]"]
-maj: 2026-11-06
+maj: 2026-12-08
 ---
 
 La logique propositionnelle étudie des propositions vraies ou fausses, reliées par des connecteurs ($\neg$, $\wedge$, $\vee$, $\Rightarrow$, $\Leftrightarrow$), que le cours pose par leurs tables de vérité. Avec $n$ variables, une table de vérité compte $2^n$ lignes (interprétations possibles). Une **[[Tautologie|tautologie]]** est toujours vraie, une **contradiction** toujours fausse, et deux propositions sont **équivalentes** si elles ont la même table ([[Équivalence logique]]).
@@ -23,4 +23,6 @@ Liens : [[Opérations sur les ensembles]] (inclusion, intersection, union et com
 
 Les exercices et le DS insistent sur la négation des propositions quantifiées ($\forall$ devient $\exists$ et inversement) et sur l'ordre des quantificateurs : $\forall x, \exists y$ ne dit pas la même chose que $\exists y, \forall x$.
 
-Résumés : [[1 - logique]], [[2 - ensembles]], [[2 - pdf]]
+En philosophie (Year 4), [[1 - Culture de la complexité]] : la [[Vérité|vérité]] est un jugement porté sur une proposition (est-elle vraie ou fausse ?), distinct de l'[[Attitude propositionnelle|attitude propositionnelle]] du sujet qui la croit.
+
+Résumés : [[1 - logique]], [[2 - ensembles]], [[2 - pdf]], [[1 - Culture de la complexité]]

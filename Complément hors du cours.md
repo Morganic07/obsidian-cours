@@ -1,12 +1,12 @@
 ---
 type: synthese
 tags: [year1, year2, year3, year4]
-maj: 2026-12-04
+maj: 2026-12-08
 ---
 
 **Complément hors du cours.** Le passage marqué ⓘ n'est pas dans le document d'origine : il a été ajouté pour compléter le cours (savoir établi, de niveau manuel).
 
-## Fiches de cours complétées (182 fiches, 3410 compléments)
+## Fiches de cours complétées (183 fiches, 3434 compléments)
 
 Nombre de compléments ⓘ entre parenthèses.
 
@@ -74,6 +74,8 @@ Nombre de compléments ⓘ entre parenthèses.
 
 **[[Cours/Sciences humaines/Communication orale/_index|Communication orale]]** : [[1 - discours]] (19)
 
+**[[Cours/Sciences humaines/Culture de la complexité/_index|Culture de la complexité]]** : [[1 - Culture de la complexité]] (24)
+
 **[[Cours/Sciences humaines/Culture du vivant/_index|Culture du vivant]]** : [[1 - Culture du vivant]] (23), [[2 - Culture du vivant]] (13), [[3 - Culture du vivant]] (44), [[4 - Culture du vivant]] (13), [[5 - Culture du vivant]] (44), [[6 - Culture du vivant]] (13), [[7 - Culture du vivant]] (27)
 
 **[[Cours/Sciences humaines/Gestion financière/_index|Gestion financière]]** : [[1 - gestion financière]] (20), [[2 - gestion financière]] (16)
@@ -88,7 +90,7 @@ Nombre de compléments ⓘ entre parenthèses.
 
 **[[Cours/Sciences humaines/SHS/_index|SHS]]** : [[1 - Ethnographie visuelle]] (31), [[2 - imaginaires du futur]] (21), [[3 - imaginaires automobile]] (15), [[4 - imaginaires de l'automobile]] (18), [[5 - usages sociaux de l'automobile]] (14)
 
-## Concepts définis hors du cours (1495)
+## Concepts définis hors du cours (1543)
 
 Pages dont la définition est un complément : notion seulement nommée dans le cours, ou introduite par un complément.
 
@@ -120,7 +122,9 @@ Ajoutés le 2026-11-19 (Graph theory, chapitre 5 ; Culture du vivant, cours 3) :
 
 Ajoutés le 2026-11-12 (programmes C et C++) : [[AddressSanitizer]], [[Alias de type (typedef)]], [[Art ASCII]], [[Bibliothèque standard du C]], [[Boucle imbriquée]], [[Classe list (C++)]], [[Comparaison de nombres flottants]], [[Compilation incrémentale]], [[Composition (programmation)]], [[Copie superficielle et copie profonde]], [[Crible d'Ératosthène]], [[Décroissance d'un tableau en pointeur]], [[Dépassement de tampon]], [[Drapeau (programmation)]], [[Erreur de décalage d'une unité]], [[Identificateur (programmation)]], [[Instruction return]], [[Instructions break et continue]], [[Invariant de classe]], [[Masquage de nom]], [[Norme ISO 8601]], [[Opérateur bit à bit]], [[Opérateur d'affectation par copie]], [[Opérateur sizeof]], [[Opérateur unaire et opérateur binaire]], [[Opérateur virgule]], [[Paire et tuple (C++)]], [[Pavé numérique]], [[Pointeur this]], [[POSIX]], [[Règle de zéro]], [[Surcharge de fonctions]], [[Table de sauts]], [[Valgrind]]
 
-### Mathématiques (51)
+### Mathématiques (52)
+
+Ajouté le 2026-12-08 (Culture de la complexité, chapitre 1) : [[Axiome]].
 
 Ajoutés le 2026-11-24 (Culture du vivant, cours 4 ; Histoire du design, chapitre 3 et texte de Simondon) : [[Analyse numérique]], [[Géométrie]].
 
@@ -132,7 +136,9 @@ Ajoutés le 2026-11-12 (programmes C et C++) : [[Aire (géométrie)]], [[Échell
 
 [[Bootstrap]], [[Comparaisons multiples]], [[Compromis biais-variance]], [[Degrés de liberté]], [[Diagramme en points]], [[Essai contrôlé randomisé]], [[Étude observationnelle et expérience randomisée]], [[Fonction de répartition empirique]], [[Formule du crible]], [[Loi conditionnelle]], [[Loi géométrique]], [[Maximum de vraisemblance]], [[Méthode des moments]], [[Multicolinéarité]], [[Paradoxe des anniversaires]], [[Puissance d'un test]], [[Régression logistique]], [[Série temporelle]], [[Taille d'effet]], [[Test binomial]], [[Test d'adéquation du χ²]], [[Test de Kolmogorov-Smirnov]], [[Test de Kruskal-Wallis]], [[Test de la médiane]], [[Test de Mann-Whitney]], [[Test de McNemar]], [[Test de Welch]], [[Test de Wilcoxon]], [[Test des runs]], [[Test du signe]], [[Théorème de Gauss-Markov]], [[V de Cramér]], [[Variable indicatrice]]
 
-### Sciences humaines (795)
+### Sciences humaines (842)
+
+Ajoutés le 2026-12-08 (Culture de la complexité, chapitre 1) : [[Amygdale]], [[Archéologie du sujet]], [[Autoritarisme]], [[Aux origines de la cognition humaine]], [[Cerveau]], [[Cogito]], [[Culture cumulative]], [[Démocratie]], [[Dignité humaine]], [[Dogmatisme]], [[Doute méthodique]], [[Droit]], [[Empirisme]], [[Épistémologie sociale]], [[Essais sur l'individualisme]], [[Fondationnalisme]], [[Fragment sur les machines]], [[Holisme]], [[Homo juridicus]], [[Individualisme]], [[Instinct]], [[Intentionnalité]], [[La Connaissance humaine]], [[La Formation de l'esprit scientifique]], [[La Peur de la liberté]], [[L'Énigme de la raison]], [[Le Sens du mouvement]], [[Neurosciences]], [[Obstacle épistémologique]], [[Perception]], [[Peur]], [[Philosophie médiévale]], [[Psychanalyse]], [[Psychologie évolutionniste]], [[Raison]], [[Raisonnement circulaire]], [[Réaction de combat-fuite]], [[Régression à l'infini]], [[Relativisme]], [[Scepticisme]], [[Stimulus]], [[Système philosophique]], [[Théétète]], [[Théorie de l'esprit]], [[Valence émotionnelle]], [[Va savoir !]], [[Vérité et véracité]]
 
 Ajoutés le 2026-12-04 (Gestion financière, chapitre 2 ; Histoire du design, chapitre 4 ; Organisations) : [[Administration publique]], [[Agilité organisationnelle]], [[Airbus]], [[Ambidextrie organisationnelle]], [[Amortissement (comptabilité)]], [[Analyse stratégique des organisations]], [[Anatomy of an AI System]], [[Angle d'attaque]], [[Artificial Unintelligence]], [[Assemblée générale]], [[Atlas of AI]], [[Auto-organisation]], [[Autofinancement]], [[Automatisation]], [[Autorité des marchés financiers]], [[Avion de ligne à réaction]], [[Axel Springer]], [[Bureaucratie (Weber)]], [[Capture réglementaire]], [[Centralisation et décentralisation]], [[Certification aéronautique]], [[Charges et produits]], [[Chaîne d'approvisionnement]], [[Classe sociale]], [[Cobalt]], [[Code de commerce]], [[Code général des impôts]], [[Colonialisme numérique]], [[Commissaire aux comptes]], [[Compagnie aérienne]], [[Comptabilité analytique]], [[Compte de résultat]], [[Conduite du changement]], [[Condé Nast]], [[Conseil d'administration]], [[Contrôle de gestion]], [[Créativité]], [[Crédit bancaire]], [[Culture de sécurité]], [[Culture professionnelle]], [[Demande solvable]], [[Dilemme de l'innovateur]], [[Direction par objectifs]], [[Division du travail]], [[Division sexuelle du travail]], [[Droit d'auteur]], [[Duopole]], [[Effet d'agrégation]], [[Effet de levier]], [[Empreinte eau]], [[En attendant les robots]], [[Entreprise libérée]], [[Erreur de catégorie]], [[Eurocentrisme]], [[Excavating AI]], [[Excédent brut d'exploitation]], [[Exercice comptable]], [[Externalisation (entreprise)]], [[Extractivisme]], [[Facteurs humains]], [[Fayolisme]], [[Federal Aviation Administration]], [[Fracture numérique]], [[Fusion-acquisition]], [[Féminisme]], [[Gender Shades]], [[Genre (sciences sociales)]], [[Gestion des connaissances]], [[Gestion des ressources humaines]], [[Gouvernance d'entreprise]], [[Hiérarchie (organisation)]], [[Holacratie]], [[Homo œconomicus]], [[Hyperpersonnalisation]], [[Hôpital]], [[INSEAD]], [[Image fidèle]], [[Impôt sur les sociétés]], [[Insee]], [[Institution (sociologie)]], [[Interculturalité]], [[Intersectionnalité]], [[Investissement (économie)]], [[Justice sociale]], [[Les mains, les outils, les armes]], [[Lien social]], [[Lithium]], [[MATIF]], [[Matériau composite]], [[McDonnell Douglas]], [[Modèle d'affaires]], [[Modèle opérationnel]], [[Modération de contenu]], [[Monastère]], [[Métaux critiques]], [[News Corp]], [[Organisation (gestion)]], [[Organisation informelle]], [[Organisation mécaniste et organique]], [[Organisation podulaire]], [[Orientation sexuelle]], [[Parasitisme économique]], [[Partie double]], [[Plan comptable général]], [[Planification (gestion)]], [[Poste aérienne]], [[Pouvoir (sociologie)]], [[Première Guerre mondiale]], [[Prise de décision fondée sur les données]], [[Professionnalisation]], [[Publicité ciblée]], [[Race After Technology]], [[Recherche et développement]], [[Redevabilité]], [[Rente (économie)]], [[Rite]], [[Routine organisationnelle]], [[Réseau électrique]], [[Salariat]], [[Silo organisationnel]], [[Socialisation]], [[Soldes intermédiaires de gestion]], [[Souveraineté numérique]], [[Stratégie d'entreprise]], [[Structure fonctionnelle]], [[Structure matricielle]], [[Subprime Attention Crisis]], [[Sud global]], [[Système européen des comptes]], [[Taux d'intérêt]], [[Taxe sur la valeur ajoutée]], [[Taxonomie]], [[Technocratie]], [[The New York Times]], [[The Washington Post]], [[Three Mile Island]], [[Théorie de la contingence]], [[Théorie des organisations]], [[Théorie des ressources]], [[Turboréacteur]], [[Types de domination]], [[Université]], [[Université McGill]], [[Valeur actionnariale]], [[Valeurs (sociologie)]], [[Violence symbolique]], [[Weapons of Math Destruction]], [[À bout des flux]], [[École classique des organisations]], [[École des relations humaines]], [[Épargne]], [[Étendue du contrôle]], [[Étude de cas (méthode)]]
 

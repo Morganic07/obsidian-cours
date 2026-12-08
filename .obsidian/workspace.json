@@ -11,28 +11,109 @@
             "id": "b34d28aab326ecc3",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
+              "type": "markdown",
+              "state": {
+                "file": "Cours/Sciences humaines/Culture de la complexité/1 - Culture de la complexité.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1 - Culture de la complexité"
+            },
+            "group": "b8edff18e199a4db"
           },
           {
             "id": "7b1b3f5a61c9ea13",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/momo/graph-satellites/AVANCEMENT.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AVANCEMENT"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
         "currentTab": 1
+      },
+      {
+        "id": "d9e59da3677dd5dd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3891a36f30b0ab2a",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Cours/Sciences humaines/Culture de la complexité/1 - Culture de la complexité.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "path:Cours/",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [
+                    {
+                      "query": "path:\"Cours/Probabilités et statistiques\"  ",
+                      "color": {
+                        "a": 1,
+                        "rgb": 14701138
+                      }
+                    },
+                    {
+                      "query": "path:\"Cours/Informatique\"  ",
+                      "color": {
+                        "a": 1,
+                        "rgb": 14725458
+                      }
+                    },
+                    {
+                      "query": "path:\"Cours/Sciences humaines\"  ",
+                      "color": {
+                        "a": 1,
+                        "rgb": 847161
+                      }
+                    },
+                    {
+                      "query": "path:\"Cours/Mathématiques\"  ",
+                      "color": {
+                        "a": 1,
+                        "rgb": 4279526
+                      }
+                    },
+                    {
+                      "query": "path:\"Cours/Design\"  ",
+                      "color": {
+                        "a": 1,
+                        "rgb": 15282094
+                      }
+                    }
+                  ],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.226040511941953,
+                  "repelStrength": 10.4619970193741,
+                  "linkStrength": 1,
+                  "linkDistance": 184,
+                  "scale": 0.9269603081712502,
+                  "close": false
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph of 1 - Culture de la complexité"
+            },
+            "group": "b8edff18e199a4db"
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -200,28 +281,42 @@
   },
   "active": "7b1b3f5a61c9ea13",
   "lastOpenFiles": [
-    "Cours/Design/Corps à l'oeuvre/2 - corps à l'oeuvre.md",
-    "CLAUDE.md",
-    "Cours/Design/Histoire du design/3 - these de Simondon.md",
-    "file:/home/momo/obsidian-cours/.claude/regles.md",
-    "file:/home/momo/obsidian-cours/.transcriptions/a51c73e3ab61cc0ba9a0a9469163335248a656ff9f88271d2df8edcb7cdb2707.md",
-    "Cours/Design/Culture du soin/3 - culture du soin.md",
-    "Concepts/Sciences humaines/Philosophie de l'histoire.md",
-    "cours dechgjezh.md",
-    "Raw/Year 4/culture du soin /chp1 - cours de la prof.pdf",
-    "Cours/Design/Culture du soin/1 - culture du soin.md",
-    "Cours/Probabilités et statistiques/Data analysis/1 - Data analysis.md",
-    "Complément hors du cours.md",
-    "Erreurs du cours.md",
-    "Cours/Design/Culture du soin/_index.md",
-    "Cours/Sciences humaines/Culture du vivant/7 - Culture du vivant.md",
-    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.3957a728c453",
-    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.ddd59b28c00c",
-    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.f15d6514abbe",
-    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.eb1d2c42997f",
-    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.e7442aadf1a0",
-    "Cours/Design/Culture du soin/2 - culture du soin.md",
-    "Cours/Design/Culture du soin/2 - culture du soin.md.tmp.22792.50c4ab140fe6",
+    "Cours/Sciences humaines/Culture de la complexité/_index.md",
+    "Cours/Sciences humaines/Culture de la complexité/_index.md.tmp.218638.ac2d053599e0",
+    "Concepts/Sciences humaines/La Connaissance humaine.md",
+    "Concepts/Sciences humaines/Va savoir !.md",
+    "Concepts/Sciences humaines/Démocratie.md",
+    "Concepts/Sciences humaines/Autoritarisme.md",
+    "Concepts/Sciences humaines/Psychanalyse.md",
+    "Concepts/Sciences humaines/La Peur de la liberté.md",
+    "Concepts/Sciences humaines/Pourquoi avons-nous peur.md",
+    "Concepts/Sciences humaines/L'Impossible Démocratie.md",
+    "Concepts/Sciences humaines/Le Sens du mouvement.md",
+    "Concepts/Sciences humaines/Aux origines de la cognition humaine.md",
+    "Concepts/Sciences humaines/Aux origines de la cognition humaine.md.tmp.218638.03e2cbf59926",
+    "Concepts/Sciences humaines/Obstacle épistémologique.md.tmp.218638.bc2223086870",
+    "Concepts/Sciences humaines/L'Énigme de la raison.md",
+    "Concepts/Sciences humaines/Raison.md",
+    "Concepts/Sciences humaines/Théorie argumentative du raisonnement.md",
+    "Concepts/Sciences humaines/La Formation de l'esprit scientifique.md",
+    "Concepts/Sciences humaines/Obstacle épistémologique.md",
+    "Concepts/Sciences humaines/Culture cumulative.md",
+    "Concepts/Sciences humaines/Apprentissage social.md",
+    "Concepts/Sciences humaines/Intentionnalité.md",
+    "Concepts/Sciences humaines/Attention conjointe.md",
+    "Concepts/Sciences humaines/Théorie de l'esprit.md",
+    "Concepts/Sciences humaines/Psychologie évolutionniste.md",
+    "Concepts/Sciences humaines/Neurosciences.md",
+    "Concepts/Sciences humaines/Instinct.md",
+    "Concepts/Sciences humaines/Instinct.md.tmp.218638.b76112e87134",
+    "Concepts/Sciences humaines/Perception.md",
+    "Concepts/Sciences humaines/Valence émotionnelle.md",
+    "Concepts/Sciences humaines/Cogito.md.tmp.218638.f5bc34bb774c",
+    "Concepts/Sciences humaines/Sujet (philosophie).md.tmp.218638.6f27001d062a",
+    "Concepts/Sciences humaines/Montage dogmatique.md.tmp.218638.1d111895be61",
+    "Concepts/Sciences humaines/Système philosophique.md.tmp.218638.9c7b0edda01c",
+    "Concepts/Sciences humaines/Système philosophique.md.tmp.218638.081f25b0428b",
+    "Concepts/Sciences humaines/Fondationnalisme.md.tmp.218638.0a6f034c654f",
     "Cours/Design/Culture du soin/images/3 - culture du soin - p9.jpg",
     "Cours/Design/Culture du soin/images/2 - culture du soin - p15.jpg",
     "Cours/Design/Culture du soin/images/2 - culture du soin - p14.jpg",
@@ -232,20 +327,6 @@
     "Cours/Design/Culture du soin/images/2 - culture du soin - p4.jpg",
     "Cours/Design/Culture du soin/images/2 - culture du soin - p3.jpg",
     "Cours/Design/Culture du soin/images/3 - culture du soin - p14.jpg",
-    "Cours/Design/Culture du soin/images",
-    "Concepts/Sciences humaines/Defuturing.md.tmp.22792.f4ac11184d1d",
-    "Concepts/Design/Soin (care).md.tmp.22792.a84fc1630cbb",
-    "Cours/Sciences humaines/Culture du vivant/4 - Culture du vivant.md",
-    "Cours/Sciences humaines/Culture du vivant/3 - Culture du vivant.md",
-    "Cours/Sciences humaines/Culture du vivant/1 - Culture du vivant.md",
-    "file:/home/momo/Code/WORKFLOW.md",
-    "Cours/Sciences humaines/Culture du vivant/6 - Culture du vivant.md",
-    "Cours/Informatique/Graph theory/5 - colorier graph.md",
-    "file:/home/momo/zone-commerciale/PLAN.md",
-    "file:/home/momo/zone-commerciale/AVANCEMENT.md",
-    "Cours/Informatique/Graph theory/4 - bellman ford.md",
-    "Cours/Informatique/Graph theory/4 - dijkstra.md",
-    "Cours/Informatique/Graph theory/4 - oriented graphs.md",
     "Untitled.canvas"
   ]
 }

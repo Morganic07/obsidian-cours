@@ -3,7 +3,7 @@ type: concept
 tags: [year4]
 aliases: [opinion, opinions, opinion commune, toute-puissance de l'opinion]
 sources: ["[[Raw/Year 4/histoire du design et interactions /chp3 - these de Simondon.pdf|chp3 - these de Simondon.pdf]]"]
-maj: 2026-11-24
+maj: 2026-12-08
 ---
 
 **Définition (complément, hors du cours)** : mot grec pour « opinion », que Platon oppose à la science (*épistémè*) : la doxa est une croyance non fondée en raison, qui peut être vraie ou fausse mais ne sait pas pourquoi. Par extension, l'ensemble des idées reçues d'un groupe ou d'une époque ; Pierre Bourdieu l'emploie pour ce qui va de soi dans un champ social.
@@ -14,4 +14,6 @@ maj: 2026-11-24
 
 [[2 - culture du soin]] : « distinguer l'apparence et l'opinion de ce qui mérite d'être tenu pour juste » ; « la vérité ne se confond pas avec ce qui apparaît ou ce que l'on croit » ([[Monde sensible et monde intelligible]], [[Réfutation socratique]]).
 
-Résumés : [[3 - these de Simondon]], [[2 - culture du soin]]
+[[1 - Culture de la complexité]] : dans les compléments, Bachelard (*[[La Formation de l'esprit scientifique]]*) : « l'opinion pense mal ; elle ne pense pas » ; l'opinion est le premier [[Obstacle épistémologique|obstacle épistémologique]].
+
+Résumés : [[3 - these de Simondon]], [[2 - culture du soin]], [[1 - Culture de la complexité]]
